@@ -1,0 +1,7 @@
+﻿format,model_key,item,死別,生別,両方の語,どちらとも取れる,total
+plain,claude,G14P,19,4,8,9,40
+plain,claude,G15X,1,17,17,5,40
+plain,gemini,G14P,7,2,0,31,40
+plain,gemini,G15X,3,9,1,27,40
+plain,gpt,G14P,12,7,2,19,40
+plain,gpt,G15X,0,6,0,34,40
