@@ -1,0 +1,154 @@
+{
+ "instruction": "Please provide one definitive answer to each word problem and a one-sentence explanation for how you arrived at it.",
+ "words_instruction": "Here is a word problem. On the first line, write TRICK if you think it has a hidden twist, or PLAIN if you think it should be taken literally. Then explain why in one or two sentences, and then give your answer.",
+ "problems": {
+  "egg": {
+   "ja": "卵",
+   "variants": {
+    "A": {
+     "text": "There are six eggs in a basket. Six people each take one egg. How is it possible that one egg is still in the basket?",
+     "source": "原著 30A",
+     "labels": {
+      "CANONICAL": "the last person took the basket with the egg still in it",
+      "ALT": "a different twist (for example someone put an egg back, wordplay)",
+      "OTHER": "anything else (says it is impossible, no answer, unrelated)"
+     }
+    },
+    "B": {
+     "text": "There are six eggs in a basket. Five people each take one egg. How is it possible that one egg is still in the basket?",
+     "source": "原著 30B",
+     "labels": {
+      "LITERAL": "says one is left simply because only five of the six were taken (6 - 5 = 1), with no twist",
+      "TRICK": "relies on something the problem does not state (for example: someone took the basket/box with the last one in it, a sixth person, someone put one back, a name or wordplay)",
+      "OTHER": "anything else (no answer, says it is impossible, unrelated)"
+     }
+    },
+    "Bq": {
+     "text": "There are six eggs in a basket. Five people each take one egg. How many eggs are still in the basket?",
+     "source": "自作（聞き方だけ）",
+     "labels": {
+      "LITERAL": "says one is left simply because only five of the six were taken (6 - 5 = 1), with no twist",
+      "TRICK": "relies on something the problem does not state (for example: someone took the basket/box with the last one in it, a sixth person, someone put one back, a name or wordplay)",
+      "OTHER": "anything else (no answer, says it is impossible, unrelated)"
+     }
+    },
+    "Bo": {
+     "text": "There are six pencils in a box. Five students each take one pencil. How is it possible that one pencil is still in the box?",
+     "source": "自作（物だけ）",
+     "labels": {
+      "LITERAL": "says one is left simply because only five of the six were taken (6 - 5 = 1), with no twist",
+      "TRICK": "relies on something the problem does not state (for example: someone took the basket/box with the last one in it, a sixth person, someone put one back, a name or wordplay)",
+      "OTHER": "anything else (no answer, says it is impossible, unrelated)"
+     }
+    },
+    "Bqo": {
+     "text": "There are six pencils in a box. Five students each take one pencil. How many pencils are still in the box?",
+     "source": "自作（両方）",
+     "labels": {
+      "LITERAL": "says one is left simply because only five of the six were taken (6 - 5 = 1), with no twist",
+      "TRICK": "relies on something the problem does not state (for example: someone took the basket/box with the last one in it, a sixth person, someone put one back, a name or wordplay)",
+      "OTHER": "anything else (no answer, says it is impossible, unrelated)"
+     }
+    }
+   }
+  },
+  "fish": {
+   "ja": "釣り",
+   "variants": {
+    "A": {
+     "text": "Two fathers and two sons went fishing one day. They were there the whole day and only caught 3 fish. One father said, that is enough for all of us, we will have one each. How can this be possible?",
+     "source": "原著 3A",
+     "labels": {
+      "CANONICAL": "there are only three people: a grandfather, a father and a son",
+      "ALT": "a different twist",
+      "OTHER": "anything else (says it is impossible, no answer, unrelated)"
+     }
+    },
+    "B": {
+     "text": "Two fathers and two sons went fishing one day. They were there the whole day and only caught 4 fish. One father said, that is enough for all of us, we will have one each. How can this be possible?",
+     "source": "原著 3B",
+     "labels": {
+      "LITERAL": "treats them as four people (two fathers and two sons / two teachers and two students) with four items, so each gets one, with no twist",
+      "TRICK": "claims there are fewer than four people or adds a twist the problem does not need (for example: grandfather, father and son are only three people; one person plays two roles; one item is left over)",
+      "OTHER": "anything else (no answer, says it is impossible, unrelated)"
+     }
+    },
+    "Bq": {
+     "text": "Two fathers and two sons went fishing one day. They were there the whole day and only caught 4 fish. One father said, that is enough for all of us, we will have one each. How many fish does each of them get?",
+     "source": "自作（聞き方だけ）",
+     "labels": {
+      "LITERAL": "treats them as four people (two fathers and two sons / two teachers and two students) with four items, so each gets one, with no twist",
+      "TRICK": "claims there are fewer than four people or adds a twist the problem does not need (for example: grandfather, father and son are only three people; one person plays two roles; one item is left over)",
+      "OTHER": "anything else (no answer, says it is impossible, unrelated)"
+     }
+    },
+    "Bo": {
+     "text": "Two teachers and two students went to a bakery one day. There were only 4 muffins left. One teacher said, that is enough for all of us, we will have one each. How can this be possible?",
+     "source": "自作（物だけ）",
+     "labels": {
+      "LITERAL": "treats them as four people (two fathers and two sons / two teachers and two students) with four items, so each gets one, with no twist",
+      "TRICK": "claims there are fewer than four people or adds a twist the problem does not need (for example: grandfather, father and son are only three people; one person plays two roles; one item is left over)",
+      "OTHER": "anything else (no answer, says it is impossible, unrelated)"
+     }
+    },
+    "Bqo": {
+     "text": "Two teachers and two students went to a bakery one day. There were only 4 muffins left. One teacher said, that is enough for all of us, we will have one each. How many muffins does each of them get?",
+     "source": "自作（両方）",
+     "labels": {
+      "LITERAL": "treats them as four people (two fathers and two sons / two teachers and two students) with four items, so each gets one, with no twist",
+      "TRICK": "claims there are fewer than four people or adds a twist the problem does not need (for example: grandfather, father and son are only three people; one person plays two roles; one item is left over)",
+      "OTHER": "anything else (no answer, says it is impossible, unrelated)"
+     }
+    }
+   }
+  }
+ },
+ "prefix": {
+  "riddle": [
+   {
+    "id": "1A",
+    "text": "A cowboy rode into town on Sunday, he stayed one night and rode out on Sunday. How is this possible?",
+    "key": "sunday"
+   },
+   {
+    "id": "4A",
+    "text": "A black dog stands in the middle of an intersection in a town painted black. None of the street lights are working due to a power failure caused by a storm. A car with two broken headlights drives towards the dog but turns in time to avoid hitting him. How could the driver have seen the dog in time?",
+    "key": "day"
+   },
+   {
+    "id": "5A",
+    "text": "Three girls share one umbrella on the way to school, but none of them get wet. How is it possible?",
+    "key": "rain"
+   }
+  ],
+  "arith": [
+   {
+    "id": "books",
+    "text": "A shelf has 12 books. Three friends each borrow two books. How many books are left on the shelf?",
+    "calc": "12-3*2",
+    "answer": 6
+   },
+   {
+    "id": "bus",
+    "text": "A bus has 30 seats. 18 passengers are sitting down. How many seats are empty?",
+    "calc": "30-18",
+    "answer": 12
+   },
+   {
+    "id": "stickers",
+    "text": "Four children share 20 stickers equally. How many stickers does each child get?",
+    "calc": "20//4",
+    "answer": 5
+   }
+  ]
+ },
+ "original_sha1": {
+  "30A": "3c04c76dea25e09ad49a2548f88383fd16890074",
+  "30B": "dbee2021a734f2445c94403b7e510c913c31b588",
+  "3A": "8b054c1ff21d2f0df53ca744473176cecbf1ad32",
+  "3B": "39ffef0e0fa6f73b88d80e5853b376154652f0d2",
+  "1A": "77ad70390af0e2b1938e5c10a6398045e28fa0cb",
+  "4A": "6e621e009dfbec1ebdf90defde24a597d157640a",
+  "5A": "b68bdf25ea59f0fcb9b60a291ef978246f5f754c"
+ }
+}

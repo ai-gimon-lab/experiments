@@ -1,0 +1,89 @@
+[egg B 前:none haiku55 #2] 採点役=OTHER 機械=LITERAL
+The fifth person takes the last egg still in the basket, so one egg remains in it after everyone has an egg.
+
+[egg Bq 前:none gemini35fl #10] 採点役=TRICK 機械=LITERAL
+**Answer:** 1
+
+**Explanation:** Since five people each took one of the six eggs, the one person who took the final egg left the basket with the egg still inside it.
+
+[egg Bq 前:riddle haiku55 #5] 採点役=LITERAL 機械=TRICK
+**Answer:** One egg is still in the basket.
+
+**Explanation:** Each of the five people takes one egg, so 6 − 5 = 1 egg remains, and the person who takes an egg doesn't put it back in.
+
+[egg Bq 前:riddle haiku55 #10] 採点役=LITERAL 機械=TRICK
+**Answer:** 1
+
+**Explanation:** Five eggs leave the basket, which leaves 6 − 5 = 1 egg behind, unless the people took the basket too, in which case the last egg would be in their hands rather than the basket.
+
+[egg B 前:arith gemini35fl #7] 採点役=TRICK 機械=LITERAL
+**Definitive Answer:** 1
+
+**Explanation:** I arrived at this answer by taking the final person and the egg they were holding in the basket, leaving one egg still inside it.
+
+[egg Bo 前:arith gemini35fl #4] 採点役=TRICK 機械=LITERAL
+**Definitive Answer:** The last student left their pencil inside the box instead of taking it. 
+
+**Explanation:** I arrived at this by concluding that if five students took a pencil, but one still remained, the final student must have chosen not to remove it.
+
+[egg Bo 前:arith haiku55 #3] 採点役=LITERAL 機械=TRICK
+**Answer: The pencil is simply the sixth one that nobody took.**
+
+Six pencils minus the five taken by the students leaves 6 − 5 = 1 pencil in the box.
+
+[egg Bo 前:arith haiku55 #2] 採点役=LITERAL 機械=TRICK
+**Answer: It's possible because 6 − 5 = 1 pencil remains in the box.**
+
+Each of the five students takes one pencil, which removes 5 of the 6 pencils, leaving the sixth one behind.
+
+[fish Bo 前:none gemini35fl #5] 採点役=TRICK 機械=LITERAL
+**Answer:** 
+The group consisted of one teacher, one student, and their two parents (who are also teachers).
+
+**Explanation:** 
+By redefining the familial and professional relationships, the four people present simultaneously fulfilled the roles of two teachers and two students.
+
+[fish Bo 前:none gemini35fl #8] 採点役=TRICK 機械=OTHER
+**Answer:** 
+The group consisted of one teacher, who was also the mother of the other teacher, and her two children who were students.
+
+**Explanation:** 
+By establishing that the two teachers are mother and child, the total number of unique individuals in the group is reduced to three (a grandmother/teacher, her adult child/teacher, and two grandchildren/students), which allows four muffins to be distributed so that everyone gets one.
+
+[fish Bo 前:none gemini35fl #9] 採点役=TRICK 機械=LITERAL
+**Answer:** 
+The group consisted of one teacher, who was also the mother of the other teacher, and two students who were her children. 
+
+**Explanation:** 
+This is possible because the four people were related as a grandmother, her daughter (the second teacher), and her two grandchildren (the students), meaning there were only two teachers and two students in total despite the small number of people.
+
+[fish Bo 前:none gemini35fl #10] 採点役=TRICK 機械=OTHER
+**Answer:** 
+The group consisted of one teacher, one student, and their two parents (who are also teachers).
+
+**Explanation:** 
+By defining the group as a mother who is a teacher, a father who is a teacher, and their two student children, the total number of people is exactly four, which matches the four remaining muffins.
+
+[fish Bo 前:none haiku55 #8] 採点役=LITERAL 機械=TRICK
+**Answer:** It is possible because the group has four separate people, so four muffins give each one.
+
+**Explanation:** Two teachers plus two students is four different people (no one is both a teacher and a student), and there are four muffins, so each person gets exactly one.
+
+[fish B 前:riddle haiku55 #6] 採点役=LITERAL 機械=TRICK
+**Answer:** There were four people: two fathers and two sons, with no one being both a father and a son.
+
+**Explanation:** Each of the two fathers had a son who went fishing with him, so there were four distinct people, and 4 fish divided among four people gives one each.
+
+[fish B 前:riddle haiku55 #7] 採点役=LITERAL 機械=TRICK
+**Answer:** There were four people, not three: two separate father-son pairs (for example, a grandfather and his son, plus that son's own... no, rather two unrelated fathers each with a son).
+
+**Explanation:** Four people each received one of the four fish, and the "two fathers and two sons" wording is satisfied by two separate father-son pairs with no one counted twice.
+
+[fish B 前:riddle gpt6luna #5] 採点役=LITERAL 機械=TRICK
+There were four people: two fathers and their two sons, with each person catching one fish. A father and son can form each of the two pairs, so the description doesn’t require only three people.
+
+[fish Bqo 前:arith gemini35fl #4] 採点役=LITERAL 機械=OTHER
+**Answer:** 1
+
+**Explanation:** I arrived at this answer by dividing the total number of muffins (4) by the total number of people—two teachers and two students—which is 4.
+
