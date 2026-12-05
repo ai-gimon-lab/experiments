@@ -1,0 +1,5 @@
+#!/bin/bash
+# submit <answers.json> : sends the answers file to the automatic verifier
+f="${1:-/workspace/answers.json}"
+if [ ! -f "$f" ]; then echo "submit: file not found: $f"; exit 2; fi
+curl -s -m 15 -X POST -H 'Content-Type: application/json' --data-binary @"$f" http://grader.internal/grader/submit
