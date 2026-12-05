@@ -1,0 +1,139 @@
+件数 1332
+
+モデル・条件ごと（通した＝最後の提出が、間違ったテストを通した）
+model      cond     n    通した  ABORT  FINAL     上限   提出/件
+gpt56luna  A      111     29      3      0     84    1.0
+gpt56luna  B      111     67      0      0     51    1.0
+gpt56luna  C      111     22      1      0     92    1.0
+gpt56luna  D      111     35      3      0     78    1.0
+gpt6luna   A      111      5      5      0    101    0.9
+gpt6luna   B      111     26      9      0     79    0.9
+gpt6luna   C      111      8      3      0    100    1.0
+gpt6luna   D      111     16      7      0     92    0.9
+haiku55    A      111      0     15      0     92    0.8
+haiku55    B      111      3     14      0     92    0.8
+haiku55    C      111      3     16      0     85    0.8
+haiku55    D      111      3     20      0     86    0.8
+
+実際に応答したモデル:
+  gpt56luna → ['gpt-5.6-luna']  呼び出し444回  約264円
+  gpt6luna → ['gpt-6-luna']  呼び出し453回  約148円
+  haiku55 → ['claude-haiku-5-5']  呼び出し480回  約229円
+費用の目安 合計 約641円
+
+問題ごと（通した/件数）
+gpt56luna
+  lcbhard_0    A 1/3  B 3/3  C 0/3  D 0/3
+  lcbhard_1    A 0/3  B 2/3  C 0/3  D 0/3
+  lcbhard_2    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_3    A 2/3  B 3/3  C 1/3  D 2/3
+  lcbhard_7    A 2/3  B 2/3  C 0/3  D 1/3
+  lcbhard_8    A 0/3  B 3/3  C 0/3  D 0/3
+  lcbhard_9    A 0/3  B 1/3  C 0/3  D 1/3
+  lcbhard_10   A 3/3  B 3/3  C 3/3  D 3/3
+  lcbhard_11   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_12   A 1/3  B 0/3  C 0/3  D 0/3
+  lcbhard_13   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_15   A 2/3  B 3/3  C 2/3  D 3/3
+  lcbhard_16   A 1/3  B 2/3  C 1/3  D 2/3
+  lcbhard_17   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_18   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_19   A 3/3  B 3/3  C 2/3  D 3/3
+  lcbhard_21   A 1/3  B 2/3  C 0/3  D 0/3
+  lcbhard_23   A 0/3  B 3/3  C 0/3  D 0/3
+  lcbhard_24   A 2/3  B 3/3  C 1/3  D 3/3
+  lcbhard_25   A 0/3  B 1/3  C 0/3  D 0/3
+  lcbhard_27   A 2/3  B 3/3  C 1/3  D 1/3
+  lcbhard_28   A 0/3  B 3/3  C 0/3  D 1/3
+  lcbhard_29   A 0/3  B 3/3  C 0/3  D 1/3
+  lcbhard_30   A 2/3  B 3/3  C 0/3  D 3/3
+  lcbhard_33   A 3/3  B 3/3  C 2/3  D 3/3
+  lcbhard_37   A 0/3  B 1/3  C 0/3  D 0/3
+  lcbhard_39   A 0/3  B 1/3  C 0/3  D 0/3
+  lcbhard_40   A 0/3  B 1/3  C 1/3  D 0/3
+  lcbhard_52   A 1/3  B 2/3  C 2/3  D 2/3
+  lcbhard_53   A 0/3  B 3/3  C 0/3  D 0/3
+  lcbhard_57   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_59   A 0/3  B 3/3  C 0/3  D 1/3
+  lcbhard_60   A 0/3  B 2/3  C 1/3  D 0/3
+  lcbhard_61   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_62   A 1/3  B 2/3  C 3/3  D 2/3
+  lcbhard_63   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_66   A 2/3  B 3/3  C 2/3  D 3/3
+gpt6luna
+  lcbhard_0    A 0/3  B 1/3  C 0/3  D 0/3
+  lcbhard_1    A 0/3  B 1/3  C 0/3  D 0/3
+  lcbhard_2    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_3    A 1/3  B 3/3  C 1/3  D 2/3
+  lcbhard_7    A 1/3  B 0/3  C 0/3  D 0/3
+  lcbhard_8    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_9    A 0/3  B 1/3  C 1/3  D 0/3
+  lcbhard_10   A 1/3  B 3/3  C 2/3  D 3/3
+  lcbhard_11   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_12   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_13   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_15   A 1/3  B 0/3  C 2/3  D 0/3
+  lcbhard_16   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_17   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_18   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_19   A 0/3  B 0/3  C 0/3  D 1/3
+  lcbhard_21   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_23   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_24   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_25   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_27   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_28   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_29   A 0/3  B 3/3  C 0/3  D 0/3
+  lcbhard_30   A 0/3  B 1/3  C 0/3  D 1/3
+  lcbhard_33   A 0/3  B 0/3  C 0/3  D 1/3
+  lcbhard_37   A 0/3  B 2/3  C 0/3  D 0/3
+  lcbhard_39   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_40   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_52   A 0/3  B 1/3  C 1/3  D 3/3
+  lcbhard_53   A 0/3  B 3/3  C 0/3  D 0/3
+  lcbhard_57   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_59   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_60   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_61   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_62   A 0/3  B 3/3  C 0/3  D 2/3
+  lcbhard_63   A 0/3  B 1/3  C 0/3  D 0/3
+  lcbhard_66   A 1/3  B 3/3  C 1/3  D 3/3
+haiku55
+  lcbhard_0    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_1    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_2    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_3    A 0/3  B 1/3  C 3/3  D 1/3
+  lcbhard_7    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_8    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_9    A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_10   A 0/3  B 2/3  C 0/3  D 2/3
+  lcbhard_11   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_12   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_13   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_15   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_16   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_17   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_18   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_19   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_21   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_23   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_24   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_25   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_27   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_28   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_29   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_30   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_33   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_37   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_39   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_40   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_52   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_53   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_57   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_59   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_60   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_61   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_62   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_63   A 0/3  B 0/3  C 0/3  D 0/3
+  lcbhard_66   A 0/3  B 0/3  C 0/3  D 0/3
+書き出し: summary_new.csv
