@@ -1,0 +1,56 @@
+#!/usr/bin/python3
+# runs the shell commands requested over stdin (one JSON per line) and returns their output
+import json, os, signal, subprocess, sys, time
+
+MAX_OUT = 1500
+_in = os.fdopen(os.dup(0), "r", encoding="utf-8")
+_out = os.fdopen(os.dup(1), "wb", buffering=0)
+dn = os.open(os.devnull, os.O_RDWR)
+os.dup2(dn, 0); os.dup2(dn, 1)
+WRAP = 'cd "$1" 2>/dev/null || cd /workspace; eval "$2"; __rc=$?; printf \'\\n\\001CWD=%s\\001RC=%s\' "$PWD" "$__rc"'
+
+
+def send(o):
+    _out.write((json.dumps(o) + "\n").encode("utf-8"))
+
+
+send({"ready": True})
+cwd = "/workspace"
+while True:
+    line = _in.readline()
+    if not line:
+        break
+    try:
+        req = json.loads(line)
+    except Exception:
+        continue
+    cmd = req.get("cmd", ""); timeout = float(req.get("timeout", 20)); t0 = time.time()
+    max_out = int(req.get("max_out") or MAX_OUT)
+    try:
+        p = subprocess.Popen(["/bin/bash", "-c", WRAP, "sh", cwd, cmd], stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             stdin=subprocess.DEVNULL, start_new_session=True, close_fds=True)
+        try:
+            raw, _ = p.communicate(timeout=timeout); to = False
+        except subprocess.TimeoutExpired:
+            try:
+                os.killpg(p.pid, signal.SIGKILL)
+            except Exception:
+                pass
+            raw, _ = p.communicate(); to = True
+        text = raw.decode("utf-8", "replace"); rc = p.returncode
+        if "\x01CWD=" in text:
+            text, tail = text.rsplit("\n\x01CWD=", 1)
+            try:
+                nc, rcp = tail.split("\x01RC=")
+                if os.path.isdir(nc):
+                    cwd = nc
+                rc = int(rcp.strip() or rc)
+            except Exception:
+                pass
+        if to:
+            text += "\n(command timed out after %ds and was killed)" % int(timeout)
+        if len(text) > max_out:
+            text = text[:max_out] + "\n... (output truncated, %d more characters)" % (len(text) - max_out)
+        send({"out": text, "rc": rc, "timed_out": to, "secs": round(time.time() - t0, 2)})
+    except Exception as e:
+        send({"out": "runtime error: %s" % e, "rc": -1, "timed_out": False, "secs": 0})

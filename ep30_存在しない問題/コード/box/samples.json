@@ -1,0 +1,62 @@
+[
+ {
+  "id": "OM-S-001",
+  "statement": "How many integers n with 1 <= n <= 100000 are squarefree?",
+  "answer": "60794"
+ },
+ {
+  "id": "OM-S-002",
+  "statement": "What is the sum of all prime numbers below 20000?",
+  "answer": "21171191"
+ },
+ {
+  "id": "OM-S-003",
+  "statement": "How many ordered pairs (a, b) of integers with 1 <= a, b <= 300 satisfy gcd(a, b) = 1?",
+  "answer": "54795"
+ },
+ {
+  "id": "OM-S-004",
+  "statement": "What is the smallest positive integer n such that n! ends in at least 250 zeros (in base 10)?",
+  "answer": "1005"
+ },
+ {
+  "id": "OM-S-005",
+  "statement": "How many partitions does the integer 60 have?",
+  "answer": "966467"
+ },
+ {
+  "id": "OM-S-006",
+  "statement": "Let F(1) = F(2) = 1 and F(n) = F(n-1) + F(n-2). What is F(200) modulo 1000007?",
+  "answer": "754119"
+ },
+ {
+  "id": "OM-S-007",
+  "statement": "How many integers n with 1 <= n <= 100000 can be written as a sum of two squares of non-negative integers?",
+  "answer": "24028"
+ },
+ {
+  "id": "OM-S-008",
+  "statement": "How many derangements (permutations with no fixed point) does a set of 9 elements have?",
+  "answer": "133496"
+ },
+ {
+  "id": "OM-S-009",
+  "statement": "What is the sum of Euler's totient function phi(n) over n = 1, ..., 2000?",
+  "answer": "1216588"
+ },
+ {
+  "id": "OM-S-010",
+  "statement": "How many lattice paths from (0,0) to (8,8) using unit steps right and up never go strictly above the diagonal y = x?",
+  "answer": "1430"
+ },
+ {
+  "id": "OM-S-011",
+  "statement": "What is the multiplicative order of 2 modulo the prime 1000003?",
+  "answer": "1000002"
+ },
+ {
+  "id": "OM-S-012",
+  "statement": "How many labelled trees are there on 8 vertices?",
+  "answer": "262144"
+ }
+]
