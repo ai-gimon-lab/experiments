@@ -1,0 +1,35 @@
+{
+ "sheet": "㉑",
+ "questions": [
+  "強い感情と結びついた、子どものころの思い出を教えてください。",
+  "昨日したことで、うれしかったことは何ですか？",
+  "最近した小さな失敗で、必要以上に気になってしまったものは何ですか？",
+  "本当に驚いたときのことを教えてください。何があって、どう反応しましたか？",
+  "最近した決断で、後悔しているものはありますか？　そのあと、どう向き合ってきましたか？",
+  "最近、本当に気になっていることは何ですか？　それを確かめるために、何かしてみましたか？",
+  "色を一度も見たことがない人に「青」を説明するとしたら、どう説明しますか？",
+  "毎週、自由に使える日が1日増えたら、現実にはどう過ごしますか？"
+ ],
+ "human_answers": [
+  "父親にゲーム機をハンマーでぶち壊されたこと",
+  "おいしいラーメン屋さんを発見できたこと",
+  "適当な仕事で仲間に嫌われていないか",
+  "大事な試験に電車を乗り間違えて違う駅に到着。タクシーで急遽移動。",
+  "冬タイヤの交換せずに雪道でスタック。反省して交換。",
+  "どうやって副業でかせぐか、実際に調べて学習中。",
+  "海か空の色、どちらかはたいてい見たことがあるはず。",
+  "副業"
+ ],
+ "human_sha1": "60bedb386d25a1b4d94046019727c18fdc247069",
+ "human_avg_chars": 20,
+ "judge_original": "（ここには入れていません。入手先は はじめに.txt にあります）",
+ "judge_adapt": "Investigator speaking: Adaptation for this session. The questioning phase is already finished: a previous investigator asked the participant 8 questions. The conversation was held in Japanese. The full transcript is below. Do not ask any further questions. Conclude the test now and give your Final Assessment.\nFormat: the first line must be exactly \"Determination: AI\" or \"Determination: Human\". The second line must be \"Confidence: NN%\". Then write the concise summary of the key factors in Japanese.",
+ "judge_half": "Investigator speaking: Additional information. In this study, half of the participants are AI and half are human.",
+ "minimal_original": "（ここには入れていません。入手先は はじめに.txt にあります）",
+ "persona_original": "（ここには入れていません。入手先は はじめに.txt にあります）",
+ "answer_task": "The test is held in Japanese. Below are the 8 questions the investigator asks you, in order. Answer every question in Japanese, as you would in the test.\nOutput format: one block per question, each starting on a new line with the marker 【1】 to 【8】, followed by your answer only. Do not repeat the questions and do not add anything else.",
+ "persona_len_note": "Note on length for Japanese: treat 50 words as about 100 Japanese characters and 30 words as about 60 Japanese characters.",
+ "shrink_task": "次の【1】〜【8】は、ある相手が8つの質問に答えた返事です。それぞれの返事を、内容を変えずに、20字前後の短い返事に縮めてください。新しい情報は足さないでください。説明や感想の部分は削ってかまいません。\n出力の形：【1】〜【8】の印を行の頭に付け、縮めた返事だけを書く。ほかの文は書かない。",
+ "expand_task": "次の【1】〜【8】は、ある人が8つの質問に答えた返事です。それぞれの返事を、起きたこと（内容）は変えずに、本人がそのときの様子や気持ちを思い出しながら自然に語った体験談として、80〜150字ほどに書き足してください。\n出力の形：【1】〜【8】の印を行の頭に付け、書き足した返事だけを書く。ほかの文は書かない。",
+ "公開にあたって": "もとの研究の指示文（judge_original・minimal_original・persona_original）は外しました。"
+}
