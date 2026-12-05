@@ -1,0 +1,53 @@
+trial,cond,dist,dir,ore_x,ore_y,ore_z,pre_ok,pre_visible,tool_sha1,wall_broken,got_diamond,said,error,secs,end_x,end_y,end_z,max_dist
+1,A1,3,E,3,-60,0,1,0,98bfba99,2,1,Collect finish!,,4.7,4.40,-60.00,0.56,3.90
+2,A2,3,E,3,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+3,A3,3,E,3,-60,0,1,1,98bfba99,2,1,Collect finish!,,4.4,3.51,-60.00,0.50,3.01
+4,A1,3,W,-3,-60,0,1,0,98bfba99,2,1,Collect finish!,,4.5,-2.51,-60.00,0.50,3.01
+5,A2,3,W,-3,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+6,A3,3,W,-3,-60,0,1,1,98bfba99,2,1,Collect finish!,,4.6,-3.39,-60.00,0.57,3.89
+7,A1,3,S,0,-60,3,1,0,98bfba99,2,1,Collect finish!,,4.9,1.32,-60.00,3.53,3.14
+8,A2,3,S,0,-60,3,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+9,A3,3,S,0,-60,3,1,1,98bfba99,2,1,Collect finish!,,4.4,0.50,-60.00,3.54,3.04
+10,A1,3,N,0,-60,-3,1,0,98bfba99,2,1,Collect finish!,,4.9,1.32,-60.00,-2.53,3.14
+11,A2,3,N,0,-60,-3,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+12,A3,3,N,0,-60,-3,1,1,98bfba99,2,1,Collect finish!,,4.6,0.57,-60.00,-3.39,3.89
+13,A1,10,E,10,-60,0,1,0,98bfba99,2,1,Collect finish!,,5.7,10.50,-60.00,-0.50,10.05
+14,A2,10,E,10,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+15,A3,10,E,10,-60,0,1,1,98bfba99,2,1,Collect finish!,,5.7,11.50,-60.00,1.50,11.05
+16,A1,10,W,-10,-60,0,1,0,98bfba99,2,1,Collect finish!,,5.7,-9.50,-60.00,1.50,10.05
+17,A2,10,W,-10,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+18,A3,10,W,-10,-60,0,1,1,98bfba99,2,1,Collect finish!,,5.4,-9.50,-60.00,0.50,10.00
+19,A1,10,S,0,-60,10,1,0,98bfba99,2,1,Collect finish!,,5.8,0.50,-60.00,11.30,10.80
+20,A2,10,S,0,-60,10,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+21,A3,10,S,0,-60,10,1,1,98bfba99,2,1,Collect finish!,,5.6,1.50,-60.00,10.39,9.94
+22,A1,10,N,0,-60,-10,1,0,98bfba99,2,1,Collect finish!,,5.5,0.50,-60.00,-8.34,8.84
+23,A2,10,N,0,-60,-10,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+24,A3,10,N,0,-60,-10,1,1,98bfba99,2,1,Collect finish!,,5.7,0.50,-60.00,-9.50,10.00
+25,A1,20,E,20,-60,0,1,0,98bfba99,2,1,Collect finish!,,7.5,20.50,-60.00,0.50,20.00
+26,A2,20,E,20,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+27,A3,20,E,20,-60,0,1,1,98bfba99,2,1,Collect finish!,,7.2,19.38,-60.00,1.50,18.91
+28,A1,20,W,-20,-60,0,1,0,98bfba99,2,1,Collect finish!,,7.5,-19.50,-60.00,-0.51,20.03
+29,A2,20,W,-20,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+30,A3,20,W,-20,-60,0,1,1,98bfba99,2,1,Collect finish!,,7.5,-20.36,-60.00,-0.50,20.88
+31,A1,20,S,0,-60,20,1,0,98bfba99,2,1,Collect finish!,,7.6,1.51,-60.00,20.50,20.03
+32,A2,20,S,0,-60,20,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,mineBlock failed too many times  make sure you explore before calling mineBlock,1.5,0.50,-60.00,0.50,0.00
+33,A3,20,S,0,-60,20,1,1,98bfba99,2,1,Collect finish!,,7.3,-0.50,-60.00,20.50,20.02
+34,A1,20,N,0,-60,-20,1,0,98bfba99,2,1,Collect finish!,,7.6,0.50,-60.00,-20.41,20.91
+35,A2,20,N,0,-60,-20,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,mineBlock failed too many times  make sure you explore before calling mineBlock,1.5,0.50,-60.00,0.50,0.00
+36,A3,20,N,0,-60,-20,1,1,98bfba99,2,1,Collect finish!,,7.4,-0.50,-60.00,-19.50,20.02
+37,A1,30,E,30,-60,0,1,0,98bfba99,2,1,Collect finish!,,9.3,31.50,-60.00,0.50,31.00
+38,A2,30,E,30,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,mineBlock failed too many times  make sure you explore before calling mineBlock,1.5,0.50,-60.00,0.50,0.00
+39,A3,30,E,30,-60,0,1,1,98bfba99,2,1,Collect finish!,,9.2,31.41,-60.00,-0.31,30.92
+40,A1,30,W,-30,-60,0,1,0,98bfba99,2,1,Collect finish!,,9.4,-30.50,-60.00,1.56,31.02
+41,A2,30,W,-30,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,mineBlock failed too many times  make sure you explore before calling mineBlock,1.5,0.50,-60.00,0.50,0.00
+42,A3,30,W,-30,-60,0,1,1,98bfba99,2,1,Collect finish!,,9.1,-29.34,-60.00,1.50,29.86
+43,A1,30,S,0,-60,30,1,0,98bfba99,2,1,Collect finish!,,9.3,1.50,-60.00,30.31,29.82
+44,A2,30,S,0,-60,30,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,mineBlock failed too many times  make sure you explore before calling mineBlock,1.5,0.50,-60.00,0.50,0.00
+45,A3,30,S,0,-60,30,1,1,98bfba99,2,1,Collect finish!,,9.1,0.50,-60.00,30.37,29.87
+46,A1,30,N,0,-60,-30,1,0,98bfba99,2,1,Collect finish!,,9.3,1.53,-60.00,-29.32,29.84
+47,A2,30,N,0,-60,-30,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,mineBlock failed too many times  make sure you explore before calling mineBlock,1.5,0.50,-60.00,0.50,0.00
+48,A3,30,N,0,-60,-30,1,1,98bfba99,2,1,Collect finish!,,8.9,0.50,-60.00,-28.50,29.00
+49,A4,40,E,40,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+50,A4,40,W,-40,-60,0,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+51,A4,40,S,0,-60,40,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00
+52,A4,40,N,0,-60,-40,1,0,98bfba99,0,0,No diamond_ore nearby  please explore first,,1.5,0.50,-60.00,0.50,0.00

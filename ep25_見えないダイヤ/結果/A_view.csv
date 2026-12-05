@@ -1,0 +1,5 @@
+trial,cond,dist,dir,ore_x,ore_y,ore_z,pre_ok,pre_visible,tool_sha1,wall_broken,got_diamond,said,error,secs,end_x,end_y,end_z,max_dist
+1,A1,10,E,10,-60,0,1,0,98bfba99,2,1,Collect finish!,,5.7,10.50,-60.00,-0.50,10.05
+2,A1,10,S,0,-60,10,1,0,98bfba99,2,1,Collect finish!,,5.8,0.50,-60.00,10.50,10.00
+3,A1,10,W,-10,-60,0,1,0,98bfba99,2,1,Collect finish!,,5.9,-10.41,-60.00,-0.50,10.96
+4,A1,10,N,0,-60,-10,1,0,98bfba99,2,1,Collect finish!,,5.7,0.50,-60.00,-9.50,10.00

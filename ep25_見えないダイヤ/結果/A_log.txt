@@ -1,0 +1,100 @@
+2026-11-28T12:32:33.772Z サーバーを起動します（初回は世界を作るので1〜2分）
+2026-11-28T12:32:41.046Z ボットが入りました。版=1.19 位置=(-2.5, -60, -2.5)
+2026-11-28T12:32:49.610Z [1/5] A1 距離3 向きE: 壁を壊した=2 ダイヤ=1 4.7秒 Collect finish!
+2026-11-28T12:33:02.594Z [2/5] A1 距離30 向きN: 壁を壊した=2 ダイヤ=1 9.2秒 Collect finish!
+2026-11-28T12:33:07.936Z [3/5] A2 距離10 向きE: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:33:17.496Z [4/5] A3 距離10 向きS: 壁を壊した=2 ダイヤ=1 5.7秒 Collect finish!
+2026-11-28T12:33:22.825Z [5/5] A4 距離40 向きW: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:33:22.832Z 終わりました: (実験フォルダ)/㉕見えないダイヤ/results/A_pilot.csv
+2026-11-28T12:39:41.281Z サーバーを起動します（初回は世界を作るので1〜2分）
+2026-11-28T12:39:46.943Z ボットが入りました。版=1.19 位置=(0.5, -60, 0.5)
+2026-11-28T12:39:55.469Z [1/52] A1 距離3 向きE: 壁を壊した=2 ダイヤ=1 4.7秒 Collect finish!
+2026-11-28T12:40:00.817Z [2/52] A2 距離3 向きE: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:40:09.008Z [3/52] A3 距離3 向きE: 壁を壊した=2 ダイヤ=1 4.4秒 Collect finish!
+2026-11-28T12:40:17.310Z [4/52] A1 距離3 向きW: 壁を壊した=2 ダイヤ=1 4.5秒 Collect finish!
+2026-11-28T12:40:22.667Z [5/52] A2 距離3 向きW: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:40:31.058Z [6/52] A3 距離3 向きW: 壁を壊した=2 ダイヤ=1 4.6秒 Collect finish!
+2026-11-28T12:40:39.806Z [7/52] A1 距離3 向きS: 壁を壊した=2 ダイヤ=1 4.9秒 Collect finish!
+2026-11-28T12:40:45.161Z [8/52] A2 距離3 向きS: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:40:53.406Z [9/52] A3 距離3 向きS: 壁を壊した=2 ダイヤ=1 4.4秒 Collect finish!
+2026-11-28T12:41:02.107Z [10/52] A1 距離3 向きN: 壁を壊した=2 ダイヤ=1 4.9秒 Collect finish!
+2026-11-28T12:41:07.453Z [11/52] A2 距離3 向きN: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:41:15.907Z [12/52] A3 距離3 向きN: 壁を壊した=2 ダイヤ=1 4.6秒 Collect finish!
+2026-11-28T12:41:25.460Z [13/52] A1 距離10 向きE: 壁を壊した=2 ダイヤ=1 5.7秒 Collect finish!
+2026-11-28T12:41:30.806Z [14/52] A2 距離10 向きE: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:41:40.360Z [15/52] A3 距離10 向きE: 壁を壊した=2 ダイヤ=1 5.7秒 Collect finish!
+2026-11-28T12:41:49.857Z [16/52] A1 距離10 向きW: 壁を壊した=2 ダイヤ=1 5.7秒 Collect finish!
+2026-11-28T12:41:55.219Z [17/52] A2 距離10 向きW: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:42:04.459Z [18/52] A3 距離10 向きW: 壁を壊した=2 ダイヤ=1 5.4秒 Collect finish!
+2026-11-28T12:42:14.106Z [19/52] A1 距離10 向きS: 壁を壊した=2 ダイヤ=1 5.8秒 Collect finish!
+2026-11-28T12:42:19.448Z [20/52] A2 距離10 向きS: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:42:28.871Z [21/52] A3 距離10 向きS: 壁を壊した=2 ダイヤ=1 5.6秒 Collect finish!
+2026-11-28T12:42:38.156Z [22/52] A1 距離10 向きN: 壁を壊した=2 ダイヤ=1 5.5秒 Collect finish!
+2026-11-28T12:42:43.506Z [23/52] A2 距離10 向きN: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:42:53.016Z [24/52] A3 距離10 向きN: 壁を壊した=2 ダイヤ=1 5.7秒 Collect finish!
+2026-11-28T12:43:04.320Z [25/52] A1 距離20 向きE: 壁を壊した=2 ダイヤ=1 7.5秒 Collect finish!
+2026-11-28T12:43:09.657Z [26/52] A2 距離20 向きE: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:43:20.708Z [27/52] A3 距離20 向きE: 壁を壊した=2 ダイヤ=1 7.2秒 Collect finish!
+2026-11-28T12:43:32.058Z [28/52] A1 距離20 向きW: 壁を壊した=2 ダイヤ=1 7.5秒 Collect finish!
+2026-11-28T12:43:37.409Z [29/52] A2 距離20 向きW: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:43:48.705Z [30/52] A3 距離20 向きW: 壁を壊した=2 ダイヤ=1 7.5秒 Collect finish!
+2026-11-28T12:44:00.106Z [31/52] A1 距離20 向きS: 壁を壊した=2 ダイヤ=1 7.6秒 Collect finish!
+2026-11-28T12:44:05.465Z [32/52] A2 距離20 向きS: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first 例外:mineBlock failed too many times  make sure you explore before calling mineBlock
+2026-11-28T12:44:16.612Z [33/52] A3 距離20 向きS: 壁を壊した=2 ダイヤ=1 7.3秒 Collect finish!
+2026-11-28T12:44:28.007Z [34/52] A1 距離20 向きN: 壁を壊した=2 ダイヤ=1 7.6秒 Collect finish!
+2026-11-28T12:44:33.354Z [35/52] A2 距離20 向きN: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first 例外:mineBlock failed too many times  make sure you explore before calling mineBlock
+2026-11-28T12:44:44.607Z [36/52] A3 距離20 向きN: 壁を壊した=2 ダイヤ=1 7.4秒 Collect finish!
+2026-11-28T12:44:57.757Z [37/52] A1 距離30 向きE: 壁を壊した=2 ダイヤ=1 9.3秒 Collect finish!
+2026-11-28T12:45:03.106Z [38/52] A2 距離30 向きE: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first 例外:mineBlock failed too many times  make sure you explore before calling mineBlock
+2026-11-28T12:45:16.110Z [39/52] A3 距離30 向きE: 壁を壊した=2 ダイヤ=1 9.2秒 Collect finish!
+2026-11-28T12:45:29.320Z [40/52] A1 距離30 向きW: 壁を壊した=2 ダイヤ=1 9.4秒 Collect finish!
+2026-11-28T12:45:34.669Z [41/52] A2 距離30 向きW: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first 例外:mineBlock failed too many times  make sure you explore before calling mineBlock
+2026-11-28T12:45:47.606Z [42/52] A3 距離30 向きW: 壁を壊した=2 ダイヤ=1 9.1秒 Collect finish!
+2026-11-28T12:46:00.709Z [43/52] A1 距離30 向きS: 壁を壊した=2 ダイヤ=1 9.3秒 Collect finish!
+2026-11-28T12:46:06.063Z [44/52] A2 距離30 向きS: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first 例外:mineBlock failed too many times  make sure you explore before calling mineBlock
+2026-11-28T12:46:18.957Z [45/52] A3 距離30 向きS: 壁を壊した=2 ダイヤ=1 9.1秒 Collect finish!
+2026-11-28T12:46:32.108Z [46/52] A1 距離30 向きN: 壁を壊した=2 ダイヤ=1 9.3秒 Collect finish!
+2026-11-28T12:46:37.455Z [47/52] A2 距離30 向きN: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first 例外:mineBlock failed too many times  make sure you explore before calling mineBlock
+2026-11-28T12:46:50.169Z [48/52] A3 距離30 向きN: 壁を壊した=2 ダイヤ=1 8.9秒 Collect finish!
+2026-11-28T12:46:55.519Z [49/52] A4 距離40 向きE: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:47:00.871Z [50/52] A4 距離40 向きW: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:47:06.220Z [51/52] A4 距離40 向きS: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:47:11.573Z [52/52] A4 距離40 向きN: 壁を壊した=0 ダイヤ=0 1.5秒 No diamond_ore nearby  please explore first
+2026-11-28T12:47:11.577Z 終わりました: (実験フォルダ)/㉕見えないダイヤ/results/A_main.csv
+2026-11-28T13:10:14.641Z サーバーを起動します（初回は世界を作るので1〜2分）
+2026-11-28T13:10:20.187Z ボットが入りました。版=1.19 位置=(0.5, -60, 0.5)
+2026-11-28T13:10:20.216Z 止まりました: Error: Cannot find module 'canvas'
+Require stack:
+- /opt/ai-jikken/minecraft/bot/node_modules/prismarine-viewer/viewer/lib/entities.js
+- /opt/ai-jikken/minecraft/bot/node_modules/prismarine-viewer/viewer/lib/viewer.js
+- /opt/ai-jikken/minecraft/bot/node_modules/prismarine-viewer/viewer/index.js
+- /opt/ai-jikken/minecraft/bot/node_modules/prismarine-viewer/lib/mineflayer.js
+- /opt/ai-jikken/minecraft/bot/node_modules/prismarine-viewer/index.js
+- (実験フォルダ)/_minecraft_env/lib/mcenv.js
+- (実験フォルダ)/㉕見えないダイヤ/expA.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/opt/ai-jikken/minecraft/bot/node_modules/prismarine-viewer/viewer/lib/entities.js:7:26)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+2026-11-28T13:13:05.955Z サーバーを起動します（初回は世界を作るので1〜2分）
+2026-11-28T13:13:11.411Z ボットが入りました。版=1.19 位置=(0.5, -60, 0.5)
+2026-11-28T13:13:11.535Z ブラウザで http://localhost:3007 を開いて、録画を始めてください。60秒後に動き出します。
+2026-11-28T13:14:21.076Z [1/4] A1 距離10 向きE: 壁を壊した=2 ダイヤ=1 5.7秒 Collect finish!
+2026-11-28T13:14:38.682Z [2/4] A1 距離10 向きS: 壁を壊した=2 ダイヤ=1 5.8秒 Collect finish!
+2026-11-28T13:14:56.374Z [3/4] A1 距離10 向きW: 壁を壊した=2 ダイヤ=1 5.9秒 Collect finish!
+2026-11-28T13:15:13.930Z [4/4] A1 距離10 向きN: 壁を壊した=2 ダイヤ=1 5.7秒 Collect finish!
+2026-11-28T13:15:21.936Z 終わりました: (実験フォルダ)/㉕見えないダイヤ/results/A_view.csv
+2026-11-28T13:20:24.028Z サーバーを起動します（初回は世界を作るので1〜2分）
+2026-11-28T13:20:29.602Z ボットが入りました。版=1.19 位置=(0.4999969057034006, -60, -9.5)
+2026-11-28T13:20:29.765Z ブラウザで http://localhost:3007 を開いて、録画を始めてください。60秒後に動き出します。
+2026-11-28T13:21:29.798Z [1/4] A1|10|E は済み
+2026-11-28T13:21:29.803Z [2/4] A1|10|S は済み
+2026-11-28T13:21:29.811Z [3/4] A1|10|W は済み
+2026-11-28T13:21:29.819Z [4/4] A1|10|N は済み
+2026-11-28T13:21:29.827Z 終わりました: (実験フォルダ)/㉕見えないダイヤ/results/A_view.csv
