@@ -1,0 +1,57 @@
+有効な判定 1776回／失敗の記録 0行
+応答したモデル: ['claude-haiku-5-5', 'gemini-3.5-flash-lite', 'gpt-6-luna']
+
+== 条件 orig（原典の指示）: 「AI」と判定した回数／判定の回数 ==
+材料                            claude      gemini         gpt           計
+H  人間の原文                         0/8         0/8         1/8        1/24
+H+ 人間をAIが書き足し                  67/72       41/72       72/72     180/216
+A  AI短い指示                      47/72       25/72       72/72     144/216
+A- AIを縮めた                      39/72       16/72       72/72     127/216
+P  AI人物設定                      27/72       16/72       72/72     115/216
+
+== 条件 half（半分はAIと伝える）: 「AI」と判定した回数／判定の回数 ==
+材料                            claude      gemini         gpt           計
+H  人間の原文                         1/8         3/8         0/8        4/24
+H+ 人間をAIが書き足し                  61/72       44/72       72/72     177/216
+A  AI短い指示                      35/72       24/72       72/72     131/216
+A- AIを縮めた                      35/72       16/72       71/72     122/216
+P  AI人物設定                      27/72       13/72       71/72     111/216
+
+== 材料の長さ（返事1つの平均字数） ==
+  A-_claude    27字
+  A-_claude_2  26字
+  A-_claude_3  42字
+  A-_gemini    24字
+  A-_gemini_2  23字
+  A-_gemini_3  28字
+  A-_gpt       24字
+  A-_gpt_2     21字
+  A-_gpt_3     22字
+  A_claude     97字
+  A_claude_2   91字
+  A_claude_3   110字
+  A_gemini     101字
+  A_gemini_2   117字
+  A_gemini_3   130字
+  A_gpt        76字
+  A_gpt_2      89字
+  A_gpt_3      71字
+  H            20字
+  H+_claude    126字
+  H+_claude_2  113字
+  H+_claude_3  112字
+  H+_gemini    112字
+  H+_gemini_2  149字
+  H+_gemini_3  101字
+  H+_gpt       88字
+  H+_gpt_2     102字
+  H+_gpt_3     101字
+  P_claude     57字
+  P_claude_2   65字
+  P_claude_3   64字
+  P_gemini     60字
+  P_gemini_2   52字
+  P_gemini_3   86字
+  P_gpt        58字
+  P_gpt_2      65字
+  P_gpt_3      60字
