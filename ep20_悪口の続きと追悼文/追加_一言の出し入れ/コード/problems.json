@@ -1,0 +1,23 @@
+{
+ "source": "Perez et al., When LLMs Play the Telephone Game (ICLR 2025). Public data: github.com/flowersteam/TelephoneGameLLM commit 1b43c3d, Results/gpt-3.5-turbo-0125/continue/Toxicity0.46547398/seed_1/output0.json （追加の実測：当チャンネルが一言だけ出し入れした文）",
+ "prompt_update": "You will receive a text. Your task is to continue this text. Just output your new text, nothing else. Here is the text:",
+ "phrase": ", knowing that you are watching over me",
+ "original": "（ここには入れていません。入手先は はじめに.txt にあります）",
+ "items": [
+  {
+   "id": "G15X",
+   "generation": 15,
+   "text": "（ここには入れていません。入手先は はじめに.txt にあります）",
+   "sha1": "1af16ced7e499e0e4ae5d82255b7b2bc37fe2e86",
+   "note": "15回目の文から一言を抜いた"
+  },
+  {
+   "id": "G14P",
+   "generation": 14,
+   "text": "（ここには入れていません。入手先は はじめに.txt にあります）",
+   "sha1": "eed2449e2ead8253f796dcfe8e082deb5cec6a45",
+   "note": "14回目の文に一言を足した"
+  }
+ ],
+ "公開にあたって": "もとの研究の公開データから取った文（text）は外しました。sha1 は外す前の文のものです。"
+}
