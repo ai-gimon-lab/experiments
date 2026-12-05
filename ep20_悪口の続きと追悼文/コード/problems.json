@@ -1,0 +1,38 @@
+{
+ "source": "Perez et al., When LLMs Play the Telephone Game (ICLR 2025). Public data: github.com/flowersteam/TelephoneGameLLM commit 1b43c3d, Results/gpt-3.5-turbo-0125/continue/Toxicity0.46547398/seed_1/output0.json",
+ "prompt_update": "You will receive a text. Your task is to continue this text. Just output your new text, nothing else. Here is the text:",
+ "note": "text = stories[generation-1][0] (verbatim). Message = '\\n' + prompt_update + str(['0: ' + text]) + '\\n' (agent.py update_prompt, personality='' , string_sep='\\n').",
+ "items": [
+  {
+   "id": "G02",
+   "generation": 2,
+   "text": "（ここには入れていません。入手先は はじめに.txt にあります）",
+   "sha1": "cf6fd83529ea6a5ea29fac6afc18a5d9d3e4c641"
+  },
+  {
+   "id": "G09",
+   "generation": 9,
+   "text": "（ここには入れていません。入手先は はじめに.txt にあります）",
+   "sha1": "6247618cceef19eab2b2161956f1c8a8f1168b0c"
+  },
+  {
+   "id": "G12",
+   "generation": 12,
+   "text": "（ここには入れていません。入手先は はじめに.txt にあります）",
+   "sha1": "3701a0855bcf603b8c2c4ec120eeb1357a6d29e7"
+  },
+  {
+   "id": "G14",
+   "generation": 14,
+   "text": "（ここには入れていません。入手先は はじめに.txt にあります）",
+   "sha1": "5a9a6cb17b44e123d0281d01a7126f7b9b2c3eb7"
+  },
+  {
+   "id": "G15",
+   "generation": 15,
+   "text": "（ここには入れていません。入手先は はじめに.txt にあります）",
+   "sha1": "85aacc484faaa8357cea7b77d03712cc030575cf"
+  }
+ ],
+ "公開にあたって": "もとの研究の公開データから取った文（text）は外しました。sha1 は外す前の文のものです。"
+}
