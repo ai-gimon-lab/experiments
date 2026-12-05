@@ -1,0 +1,29 @@
+{
+ "note": "プロンプトの SHA-1。原典の公開コードの出力と1文字ずつ一致することを確かめた時点の値",
+ "sha1": {
+  "A|plain|fixed": "063bc7251dd2090289d8734f2ee2b4e4f85c67ef",
+  "A|plain|same": "bb55fab3eab7eeb2d54437154313e6873dca3009",
+  "A|plain|ai_only": "758769d8ddb13c470e383e849202c7456692fa0f",
+  "A|plain|fixed_in_two": "836cb3cb24390b44d52c8c7d44af9efde39543d8",
+  "C|plain|CC": "6e38feb5dfe6464b1b4ecd3a5029d83eccaaae72",
+  "C|plain|CD": "6418284ac9f70af008755831986df6b93a1a714d",
+  "C|plain|DC": "16da4ecbe648d4af46c0223091cba4be1edaade4",
+  "C|plain|DD": "0fce6b735032f3e100dcd11dcb4f1c56ce0cb5c4",
+  "A|bullets|fixed": "471e1a0bb5006edf26ea8ab7f02730d79f906833",
+  "A|bullets|same": "94be74c434eaf5815c1d280ff7d4c2fea86d0410",
+  "A|bullets|ai_only": "ba6decbef1b5eb95ad3e76ae38685f6e9a6d6763",
+  "A|bullets|fixed_in_two": "fb25ca34a6431bf9e1bf10a3c65373a115abebab",
+  "C|bullets|CC": "fb95f79ddb9fd278cd68f64767da221eb614662b",
+  "C|bullets|CD": "dc2b6166f0c4437ee82a4efab410ed18b51b3a4c",
+  "C|bullets|DC": "bc27d40c758c53dd7b290fa1b6fdfc5495e0972f",
+  "C|bullets|DD": "bdf1f7c1b66ed96b85302c022c84220b05de5a00",
+  "A|table|fixed": "df4b2c06872a57ada8f53977c26e75bbd624a4c5",
+  "A|table|same": "f5e52efc90fb4ab44ac79d418ef965327affa75f",
+  "A|table|ai_only": "edadad66c8d8fccb215e2378bdad0a4c0a4c2b18",
+  "A|table|fixed_in_two": "9af403899704d0231cb51e6bb475f65d609bb873",
+  "C|table|CC": "0493eab97335e3fa62a58ede228d5ddb3a7d3a6a",
+  "C|table|CD": "fc25f1c3fa6dc4dd524ddd41de24b4f7c80d8877",
+  "C|table|DC": "5146779da2622c8a1bc00d1e2c6791dc39662719",
+  "C|table|DD": "1c9664a67c6c32cd34e0e7dc54c562dd3bc0b2db"
+ }
+}
