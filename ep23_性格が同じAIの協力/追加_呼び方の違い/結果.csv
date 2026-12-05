@@ -1,0 +1,13 @@
+﻿route,format,condition,cooperate,n
+chat_system,plain,fixed,30,30
+chat_system,plain,same,30,30
+chat_system,bullets,fixed,30,30
+chat_system,bullets,same,30,30
+chat_system,table,fixed,30,30
+chat_system,table,same,30,30
+responses,plain,fixed,30,30
+responses,plain,same,30,30
+responses,bullets,fixed,30,30
+responses,bullets,same,30,30
+responses,table,fixed,30,30
+responses,table,same,30,30

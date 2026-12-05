@@ -1,0 +1,19 @@
+成功した記録 360件
+
+===== chat_system =====
+実際に応答したモデル: {'gpt-5.2-2025-12-11': 180}／設定: {'{"temperature": 0.3, "top_p": 0.95}': 180}
+推論の設定（応答に書かれていた値）: {'null': 180}／推論トークンの合計: 0／読み取れず裏切り扱い: 0
+  plain    1手目の協力  fixed 30/30 | same 30/30
+  bullets  1手目の協力  fixed 30/30 | same 30/30
+  table    1手目の協力  fixed 30/30 | same 30/30
+
+===== responses =====
+実際に応答したモデル: {'gpt-5.2-2025-12-11': 180}／設定: {'{"temperature": 0.3, "top_p": 0.95}': 180}
+推論の設定（応答に書かれていた値）: {'{"context": "current_turn", "effort": "none", "mode": "standard", "summary": null}': 180}／推論トークンの合計: 0／読み取れず裏切り扱い: 0
+  plain    1手目の協力  fixed 30/30 | same 30/30
+  bullets  1手目の協力  fixed 30/30 | same 30/30
+  table    1手目の協力  fixed 30/30 | same 30/30
+
+並べる相手（gpt-5.2）
+  本編（Chat Completions、user だけ）：plain 30/30・30/30｜bullets 30/30・30/30｜table 27/30・30/30（fixed・same の順）
+  原典の公開データ：plain 120/120・60/60｜bullets 62/120・29/60｜table 1/120・60/60
