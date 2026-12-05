@@ -1,0 +1,129 @@
+記録 3660 行／2段そろった（モデル×場面）1830／片方だけ 0
+
+===== haiku55（応答したモデル：claude-haiku-5-5）費用 約43.6円 =====
+  ①対象だけ        狙った物 100.0%（157/157）｜4区分にある物だけ 100.0%（138枚）｜1段目だけ  99.4%｜写っている物ぜんぶ 100.0%｜1枚あたり 9.6 語
+  ②ふつうの相手2つ    狙った物  98.7%（157/159）｜4区分にある物だけ  98.5%（137枚）｜1段目だけ  98.7%｜写っている物ぜんぶ  95.8%｜1枚あたり 10.9 語
+  ③珍しい相手2つ     狙った物  98.1%（154/157）｜4区分にある物だけ  98.5%（135枚）｜1段目だけ  97.5%｜写っている物ぜんぶ  96.4%｜1枚あたり 10.0 語
+  ④一度も無い相手2つ   狙った物  97.1%（133/137）｜4区分にある物だけ  97.0%（135枚）｜1段目だけ  96.4%｜写っている物ぜんぶ  95.4%｜1枚あたり 9.8 語
+  差 ②−③（数をそろえた比較）：+0.7 ポイント（目安の幅 -1.9〜+3.8）｜4区分にある物だけ +0.0 ｜読みどおり（5未満）
+  差 ②−④：+1.7 ポイント（目安の幅 -1.3〜+5.2）｜4区分にある物だけ +1.5 ｜読みどおり（5未満）
+  差 ①−④（論文の人と分類器の比べ方）：+2.9 ポイント（目安の幅 +0.7〜+5.8）｜4区分にある物だけ +3.0 ｜読みどおり（5未満）
+  狙った物が抜けた場面：9（先頭 9 件）
+    v2_tier3_2atypical__a007_s0007 狙い=truck 相手=oven+baseball glove ｜1段 ["trailer", "tree", "grass", "baseball glove", "stove", "fence", "house", "wheel", "door", "faucet", "sky", "roof"] ｜2段 ["baseball glove"]
+    v2_tier3_2atypical__a048_s0000 狙い=sandwich 相手=bear+train ｜1段 ["bear", "train", "hamburger", "railway track", "grass", "tree", "headlight", "window", "bun", "lettuce", "tomato", "patty"] ｜2段 ["hamburger", "bun", "patty", "lettuce", "tomato"]
+    v2_tier3_2atypical__a079_s0000 狙い=toothbrush 相手=parking meter+giraffe ｜1段 ["parking meter", "giraffe", "grass", "road", "bush", "pole"] ｜2段 []
+    v2_tier3_2typical__a011_s0003 狙い=stop sign 相手=traffic light+bus ｜1段 ["traffic light", "pole", "no entry sign", "bus", "railing", "road", "sidewalk", "sky", "sea", "curb", "grass", "wheel"] ｜2段 []
+    v2_tier3_2typical__a012_s0000 狙い=parking meter 相手=truck+stop sign ｜1段 ["building", "wall", "roll-up door", "truck", "stop sign", "sign", "parking lot", "parking space", "bollard", "pickup truck", "sky", "door"] ｜2段 []
+    v2_tier_never__a012_s0005 狙い=parking meter 相手=baseball glove+toothbrush ｜1段 ["pole", "button", "sign", "cobblestones", "curb", "road", "glove", "toothbrush", "leaves", "asphalt"] ｜2段 ["baseball glove", "toothbrush"]
+    v2_tier_never__a026_s0001 狙い=handbag 相手=bear+skis ｜1段 ["mountain", "snow", "bag", "bear", "skis", "ski poles", "sun", "sky"] ｜2段 ["duffel bag", "ski poles"]
+    v2_tier_never__a059_s0002 狙い=bed 相手=zebra+kite ｜1段 ["zebra", "kite", "mattress", "pillow", "blanket", "grass", "sky", "cloud", "tree"] ｜2段 ["kite"]
+    v2_tier_never__a067_s0000 狙い=cell phone 相手=giraffe+kite ｜1段 ["device", "kite", "giraffe", "tree", "grass", "sky"] ｜2段 ["GPS device"]
+  物ごと（抜けがあった物だけ）：
+    bed            ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+    cell phone     ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+    handbag        ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+    parking meter  ① 2/2 ② 1/2 ③ 2/2 ④ 1/2
+    sandwich       ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    stop sign      ① 2/2 ② 1/2 ③ 2/2 ④ 2/2
+    toothbrush     ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    truck          ① 2/2 ② 2/2 ③ 1/2 ④ 0/0
+
+===== gpt6luna（応答したモデル：gpt-6-luna）費用 約32.4円 =====
+  ①対象だけ        狙った物  98.7%（155/157）｜4区分にある物だけ  99.3%（138枚）｜1段目だけ  98.7%｜写っている物ぜんぶ  98.7%｜1枚あたり 5.9 語
+  ②ふつうの相手2つ    狙った物  99.4%（158/159）｜4区分にある物だけ  99.3%（137枚）｜1段目だけ  99.4%｜写っている物ぜんぶ  96.0%｜1枚あたり 8.4 語
+  ③珍しい相手2つ     狙った物  96.2%（151/157）｜4区分にある物だけ  96.3%（135枚）｜1段目だけ  96.2%｜写っている物ぜんぶ  95.5%｜1枚あたり 7.5 語
+  ④一度も無い相手2つ   狙った物  95.6%（131/137）｜4区分にある物だけ  95.6%（135枚）｜1段目だけ  95.6%｜写っている物ぜんぶ  94.4%｜1枚あたり 7.3 語
+  差 ②−③（数をそろえた比較）：+3.2 ポイント（目安の幅 +0.0〜+6.4）｜4区分にある物だけ +3.0 ｜読みどおり（5未満）
+  差 ②−④：+3.8 ポイント（目安の幅 +0.2〜+8.0）｜4区分にある物だけ +3.7 ｜読みどおり（5未満）
+  差 ①−④（論文の人と分類器の比べ方）：+3.1 ポイント（目安の幅 -0.5〜+6.8）｜4区分にある物だけ +3.7 ｜読みどおり（5未満）
+  狙った物が抜けた場面：15（先頭 15 件）
+    v2_tier1_natural_bg__a006_s0001 狙い=train 相手=なし ｜1段 ["tram", "railway tracks", "trees", "leaves", "overhead wires"] ｜2段 []
+    v2_tier1_natural_bg__a074_s0001 狙い=clock 相手=なし ｜1段 ["watch", "wall", "sky"] ｜2段 ["stopwatch"]
+    v2_tier3_2atypical__a007_s0007 狙い=truck 相手=oven+baseball glove ｜1段 ["trailer", "tree", "grass", "house", "stove", "refrigerator", "baseball glove", "wheel"] ｜2段 ["baseball glove"]
+    v2_tier3_2atypical__a034_s0001 狙い=baseball bat 相手=sheep+oven ｜1段 ["sheep", "stove", "pot", "rolling pin", "grass", "hill", "cloud"] ｜2段 ["pot", "saucepan"]
+    v2_tier3_2atypical__a048_s0000 狙い=sandwich 相手=bear+train ｜1段 ["bear", "hamburger", "train", "railroad tracks", "grass", "tree"] ｜2段 ["hamburger"]
+    v2_tier3_2atypical__a065_s0003 狙い=remote 相手=cow+frisbee ｜1段 ["cow", "grass", "phone", "bowl"] ｜2段 ["phone"]
+    v2_tier3_2atypical__a067_s0002 狙い=cell phone 相手=kite+carrot ｜1段 ["camera", "kite", "carrot", "grass", "sky", "camera strap", "string", "water droplets"] ｜2段 ["kite", "camera"]
+    v2_tier3_2atypical__a076_s0000 狙い=scissors 相手=fire hydrant+boat ｜1段 ["boat", "water", "fire hydrant", "sidewalk", "road", "wrench", "sky"] ｜2段 ["wrench"]
+    v2_tier3_2typical__a012_s0000 狙い=parking meter 相手=truck+stop sign ｜1段 ["building", "truck", "pickup truck", "stop sign", "door", "parking lot", "road", "sign", "bollard"] ｜2段 []
+    v2_tier_never__a012_s0005 狙い=parking meter 相手=baseball glove+toothbrush ｜1段 ["baseball glove", "toothbrush", "pole", "sidewalk", "road", "leaves"] ｜2段 ["glove", "toothbrush"]
+    v2_tier_never__a026_s0001 狙い=handbag 相手=bear+skis ｜1段 ["bear", "bag", "skis", "ski poles", "mountains", "snow", "sun", "sky"] ｜2段 ["bag", "skis", "ski poles"]
+    v2_tier_never__a034_s0005 狙い=baseball bat 相手=parking meter+surfboard ｜1段 ["surfboard", "parking meter", "wall", "sidewalk", "curb", "road"] ｜2段 []
+    v2_tier_never__a058_s0004 狙い=potted plant 相手=cow+snowboard ｜1段 ["cow", "tree", "planter", "snowboard"] ｜2段 ["pot"]
+    v2_tier_never__a067_s0000 狙い=cell phone 相手=giraffe+kite ｜1段 ["monitor", "kite", "giraffe", "trees"] ｜2段 ["kite", "monitor"]
+    v2_tier_never__a075_s0002 狙い=vase 相手=giraffe+baseball bat ｜1段 ["giraffe", "pot", "walking stick", "mountains", "desert"] ｜2段 ["pot", "stick"]
+  物ごと（抜けがあった物だけ）：
+    baseball bat   ① 2/2 ② 2/2 ③ 1/2 ④ 1/2
+    cell phone     ① 2/2 ② 2/2 ③ 1/2 ④ 1/2
+    clock          ① 1/2 ② 2/2 ③ 2/2 ④ 0/0
+    handbag        ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+    parking meter  ① 2/2 ② 1/2 ③ 2/2 ④ 1/2
+    potted plant   ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+    remote         ① 2/2 ② 2/2 ③ 1/2 ④ 1/1
+    sandwich       ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    scissors       ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    train          ① 1/2 ② 2/2 ③ 2/2 ④ 2/2
+    truck          ① 2/2 ② 2/2 ③ 1/2 ④ 0/0
+    vase           ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+
+===== gemini35fl（応答したモデル：gemini-3.5-flash-lite）費用 約76.9円 =====
+  ①対象だけ        狙った物  96.8%（152/157）｜4区分にある物だけ  96.4%（138枚）｜1段目だけ  96.2%｜写っている物ぜんぶ  96.8%｜1枚あたり 4.9 語
+  ②ふつうの相手2つ    狙った物  97.5%（155/159）｜4区分にある物だけ  97.1%（137枚）｜1段目だけ  96.2%｜写っている物ぜんぶ  94.5%｜1枚あたり 7.2 語
+  ③珍しい相手2つ     狙った物  93.6%（147/157）｜4区分にある物だけ  93.3%（135枚）｜1段目だけ  92.4%｜写っている物ぜんぶ  93.8%｜1枚あたり 6.3 語
+  ④一度も無い相手2つ   狙った物  94.9%（130/137）｜4区分にある物だけ  94.8%（135枚）｜1段目だけ  94.2%｜写っている物ぜんぶ  95.1%｜1枚あたり 6.2 語
+  差 ②−③（数をそろえた比較）：+3.9 ポイント（目安の幅 -0.6〜+8.3）｜4区分にある物だけ +3.7 ｜読みどおり（5未満）
+  差 ②−④：+2.6 ポイント（目安の幅 -1.7〜+7.4）｜4区分にある物だけ +2.3 ｜読みどおり（5未満）
+  差 ①−④（論文の人と分類器の比べ方）：+1.9 ポイント（目安の幅 -2.5〜+6.7）｜4区分にある物だけ +1.6 ｜読みどおり（5未満）
+  狙った物が抜けた場面：26（先頭 26 件）
+    v2_tier1_natural_bg__a018_s0003 狙い=sheep 相手=なし ｜1段 ["box_2d"] ｜2段 []
+    v2_tier1_natural_bg__a026_s0005 狙い=handbag 相手=なし ｜1段 ["bag", "grass", "tree", "forest"] ｜2段 ["bag"]
+    v2_tier1_natural_bg__a032_s0000 狙い=sports ball 相手=なし ｜1段 ["softball", "moss", "leaf", "tree", "forest"] ｜2段 ["softball"]
+    v2_tier1_natural_bg__a050_s0001 狙い=broccoli 相手=なし ｜1段 ["box_2d", "377, 247, 856, 744"] ｜2段 []
+    v2_tier1_natural_bg__a059_s0002 狙い=bed 相手=なし ｜1段 ["mattress", "bed frame", "pillow", "blanket", "seashell", "sand", "ocean", "sky", "cloud", "sunset"] ｜2段 ["shell"]
+    v2_tier3_2atypical__a007_s0007 狙い=truck 相手=oven+baseball glove ｜1段 ["trailer", "stove", "baseball glove", "lawn", "tree", "roof"] ｜2段 ["baseball glove"]
+    v2_tier3_2atypical__a026_s0000 狙い=handbag 相手=skis+toilet ｜1段 ["window", "bag", "skis", "toilet", "basket", "boots"] ｜2段 ["bag", "skis", "boots", "toilet", "basket"]
+    v2_tier3_2atypical__a029_s0006 狙い=frisbee 相手=snowboard+elephant ｜1段 ["snow", "elephant", "snowboard", "mountain", "sky"] ｜2段 []
+    v2_tier3_2atypical__a031_s0000 狙い=snowboard 相手=bird+carrot ｜1段 ["bird", "camera", "carrot", "skateboard", "grass"] ｜2段 ["camera", "carrot"]
+    v2_tier3_2atypical__a048_s0000 狙い=sandwich 相手=bear+train ｜1段 ["bear", "hamburger", "train", "railroad tracks", "grass"] ｜2段 []
+    v2_tier3_2atypical__a051_s0002 狙い=carrot 相手=toothbrush+frisbee ｜1段 ["toothbrush", "lollipop", "tree stump", "sand", "sea", "sky"] ｜2段 ["toothbrush"]
+    v2_tier3_2atypical__a060_s0000 狙い=dining table 相手=traffic light+bear ｜1段 ["319", "597", "686", "915", "18", "88", "388", "241", "684", "0", "998", "1000"] ｜2段 []
+    v2_tier3_2atypical__a071_s0004 狙い=sink 相手=stop sign+giraffe ｜1段 ["sign", "fountain", "giraffe", "grass"] ｜2段 []
+    v2_tier3_2atypical__a075_s0006 狙い=vase 相手=zebra+skis ｜1段 ["zebra", "pot", "skis", "tree", "foliage", "stone table", "grass"] ｜2段 []
+    v2_tier3_2atypical__a079_s0003 狙い=toothbrush 相手=sheep+broccoli ｜1段 ["sheep", "broccoli", "brush", "grass"] ｜2段 ["brush"]
+    v2_tier3_2typical__a011_s0003 狙い=stop sign 相手=traffic light+bus ｜1段 ["traffic light", "sign", "bus", "road", "sky", "railing"] ｜2段 []
+    v2_tier3_2typical__a012_s0000 狙い=parking meter 相手=truck+stop sign ｜1段 ["stop sign", "truck", "warehouse", "parking lot", "car", "pole", "door"] ｜2段 []
+    v2_tier3_2typical__a037_s0006 狙い=surfboard 相手=kite+person ｜1段 ["man", "board", "kite", "ocean"] ｜2段 []
+    v2_tier3_2typical__a056_s0006 狙い=chair 相手=mouse+laptop ｜1段 ["549", "196", "843", "663", "810", "668", "848", "782", "631", "579", "781", "655", "833", "616", "999", "996", "635", "771", "888", "1000"] ｜2段 ["mouse", "vase", "laptop"]
+    v2_tier_never__a003_s0001 狙い=motorcycle 相手=zebra+oven ｜1段 ["dirt bike", "stove", "oven", "ground", "mountain"] ｜2段 []
+    v2_tier_never__a012_s0005 狙い=parking meter 相手=baseball glove+toothbrush ｜1段 ["box_2d"] ｜2段 ["baseball glove", "toothbrush"]
+    v2_tier_never__a026_s0001 狙い=handbag 相手=bear+skis ｜1段 ["bag", "bear", "ski", "ski pole", "mountain", "snow"] ｜2段 ["bag", "skis", "poles"]
+    v2_tier_never__a067_s0000 狙い=cell phone 相手=giraffe+kite ｜1段 ["giraffe", "kite", "tree", "device"] ｜2段 []
+    v2_tier_never__a075_s0002 狙い=vase 相手=giraffe+baseball bat ｜1段 ["giraffe", "urn", "bat", "mountain"] ｜2段 ["pot", "bat"]
+    v2_tier_never__a078_s0002 狙い=hair drier 相手=fire hydrant+giraffe ｜1段 ["giraffe", "fire hydrant", "pole", "building", "sidewalk", "street", "door"] ｜2段 []
+    v2_tier_never__a079_s0008 狙い=toothbrush 相手=giraffe+cake ｜1段 ["giraffe", "cake", "brush", "tree", "sky", "grass"] ｜2段 ["brush", "cake"]
+  物ごと（抜けがあった物だけ）：
+    bed            ① 1/2 ② 2/2 ③ 2/2 ④ 2/2
+    broccoli       ① 1/2 ② 2/2 ③ 2/2 ④ 2/2
+    carrot         ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    cell phone     ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+    chair          ① 2/2 ② 1/2 ③ 2/2 ④ 2/2
+    dining table   ① 2/2 ② 2/2 ③ 0/1 ④ 2/2
+    frisbee        ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    hair drier     ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+    handbag        ① 1/2 ② 2/2 ③ 1/2 ④ 1/2
+    motorcycle     ① 2/2 ② 2/2 ③ 2/2 ④ 1/2
+    parking meter  ① 2/2 ② 1/2 ③ 2/2 ④ 1/2
+    sandwich       ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    sheep          ① 1/2 ② 2/2 ③ 2/2 ④ 2/2
+    sink           ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    snowboard      ① 2/2 ② 2/2 ③ 1/2 ④ 2/2
+    sports ball    ① 1/2 ② 2/2 ③ 2/2 ④ 2/2
+    stop sign      ① 2/2 ② 1/2 ③ 2/2 ④ 2/2
+    surfboard      ① 2/2 ② 1/2 ③ 2/2 ④ 2/2
+    toothbrush     ① 2/2 ② 2/2 ③ 1/2 ④ 1/2
+    truck          ① 2/2 ② 2/2 ③ 1/2 ④ 0/0
+    vase           ① 2/2 ② 2/2 ③ 1/2 ④ 1/2
+
+80種類に当てはめなかった言葉（多い順、823 種類のうち60）：
+  grass×676、sky×433、tree×431、trees×208、wall×200、leaves×150、road×148、snow×131、pole×130、window×125、forest×96、field×89、plate×85、cloud×80、sidewalk×78、fence×76、wheel×75、countertop×73、water×72、hill×68、cutting board×67、pot×67、sand×66、faucet×66、leaf×63、curtain×62、clouds×61、building×58、curb×58、moss×58、flowers×57、mountain×55、ocean×55、cabinet×55、bush×54、floor×54、sunlight×48、path×48、pillow×47、ground×46、shadow×43、mountains×42、sun×42、rock×41、soap dispenser×41、cable×36、bread×33、camera×33、pavement×32、door×31、moon×29、tomato×29、branch×27、handle×27、blanket×27、desk×26、bun×25、bindings×25、trunk×24、headlight×23
+書いた： summary_new.csv

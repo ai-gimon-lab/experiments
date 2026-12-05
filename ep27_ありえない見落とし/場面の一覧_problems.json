@@ -1,0 +1,5631 @@
+[
+{
+"scene_id": "v2_tier1_natural_bg__a004_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "airplane",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a004_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "airplane",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a047_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "apple",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a047_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "apple",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a024_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "backpack",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a024_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "backpack",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a046_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "banana",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a046_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "banana",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a034_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "baseball bat",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a034_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "baseball bat",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a035_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "baseball glove",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a035_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "baseball glove",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a021_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "bear",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a021_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "bear",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a059_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "bed",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a059_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "bed",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a013_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "bench",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a013_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "bench",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a001_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "bicycle",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a001_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "bicycle",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a014_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "bird",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a014_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "bird",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a008_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "boat",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a008_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "boat",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a073_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "book",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a073_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "book",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a039_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "bottle",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a039_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "bottle",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a045_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "bowl",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a045_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "bowl",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a050_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "broccoli",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a050_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "broccoli",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a005_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "bus",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a005_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "bus",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a055_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "cake",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a055_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "cake",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a002_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "car",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a002_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "car",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a051_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "carrot",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a051_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "carrot",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a015_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "cat",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a015_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "cat",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a067_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "cell phone",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a067_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "cell phone",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a056_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "chair",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a056_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "chair",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a074_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "clock",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a074_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "clock",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a057_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "couch",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a057_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "couch",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a019_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "cow",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a019_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "cow",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a041_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "cup",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a041_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "cup",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a060_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "dining table",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a060_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "dining table",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a016_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "dog",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a016_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "dog",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a054_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "donut",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a054_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "donut",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a020_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "elephant",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a020_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "elephant",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a010_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "fire hydrant",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a010_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "fire hydrant",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a042_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "fork",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a042_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "fork",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a029_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "frisbee",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a029_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "frisbee",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a023_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "giraffe",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a023_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "giraffe",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a078_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "hair drier",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a078_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "hair drier",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a026_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "handbag",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a026_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "handbag",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a017_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "horse",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a017_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "horse",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a052_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "hot dog",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a052_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "hot dog",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a066_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "keyboard",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a066_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "keyboard",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a033_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "kite",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a033_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "kite",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a043_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "knife",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a043_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "knife",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a063_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "laptop",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a063_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "laptop",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a068_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "microwave",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a068_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "microwave",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a003_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "motorcycle",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a003_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "motorcycle",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a064_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "mouse",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a064_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "mouse",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a049_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "orange",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a049_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "orange",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a012_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "parking meter",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a012_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "parking meter",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a000_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "person",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a000_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "person",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a053_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "pizza",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a053_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "pizza",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a058_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "potted plant",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a058_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "potted plant",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a072_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "refrigerator",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a072_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "refrigerator",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a065_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "remote",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a065_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "remote",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a048_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "sandwich",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a048_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "sandwich",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a076_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "scissors",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a076_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "scissors",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a018_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "sheep",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a018_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "sheep",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a071_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "sink",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a071_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "sink",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a036_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "skateboard",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a036_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "skateboard",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a030_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "skis",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a030_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "skis",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a031_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "snowboard",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a031_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "snowboard",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a044_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "spoon",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a044_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "spoon",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a032_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "sports ball",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a032_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "sports ball",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a011_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "stop sign",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a011_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "stop sign",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a028_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "suitcase",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a028_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "suitcase",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a037_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "surfboard",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a037_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "surfboard",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a077_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "teddy bear",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a077_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "teddy bear",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a038_s0005",
+"tier": "tier1_natural_bg",
+"anchor": "tennis racket",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a038_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "tennis racket",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a027_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "tie",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a070_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "toaster",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a070_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "toaster",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a061_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "toilet",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a061_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "toilet",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a079_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "toothbrush",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a079_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "toothbrush",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a009_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "traffic light",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a009_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "traffic light",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a006_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "train",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a006_s0000",
+"tier": "tier1_natural_bg",
+"anchor": "train",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a007_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "truck",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a007_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "truck",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a062_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "tv",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a062_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "tv",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a025_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "umbrella",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a025_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "umbrella",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a075_s0003",
+"tier": "tier1_natural_bg",
+"anchor": "vase",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a075_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "vase",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a040_s0004",
+"tier": "tier1_natural_bg",
+"anchor": "wine glass",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a040_s0001",
+"tier": "tier1_natural_bg",
+"anchor": "wine glass",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a022_s0002",
+"tier": "tier1_natural_bg",
+"anchor": "zebra",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier1_natural_bg__a022_s0006",
+"tier": "tier1_natural_bg",
+"anchor": "zebra",
+"partners": [],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a004_s0004",
+"tier": "tier3_2typical",
+"anchor": "airplane",
+"partners": [
+"truck",
+"car"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a004_s0001",
+"tier": "tier3_2typical",
+"anchor": "airplane",
+"partners": [
+"truck",
+"bird"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a047_s0006",
+"tier": "tier3_2typical",
+"anchor": "apple",
+"partners": [
+"carrot",
+"banana"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a047_s0007",
+"tier": "tier3_2typical",
+"anchor": "apple",
+"partners": [
+"dining table",
+"oven"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a024_s0007",
+"tier": "tier3_2typical",
+"anchor": "backpack",
+"partners": [
+"snowboard",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a024_s0001",
+"tier": "tier3_2typical",
+"anchor": "backpack",
+"partners": [
+"car",
+"umbrella"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a046_s0000",
+"tier": "tier3_2typical",
+"anchor": "banana",
+"partners": [
+"spoon",
+"refrigerator"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a046_s0007",
+"tier": "tier3_2typical",
+"anchor": "banana",
+"partners": [
+"spoon",
+"microwave"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a034_s0007",
+"tier": "tier3_2typical",
+"anchor": "baseball bat",
+"partners": [
+"baseball glove",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a034_s0004",
+"tier": "tier3_2typical",
+"anchor": "baseball bat",
+"partners": [
+"baseball glove",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a035_s0004",
+"tier": "tier3_2typical",
+"anchor": "baseball glove",
+"partners": [
+"person",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a035_s0006",
+"tier": "tier3_2typical",
+"anchor": "baseball glove",
+"partners": [
+"sports ball",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a021_s0002",
+"tier": "tier3_2typical",
+"anchor": "bear",
+"partners": [
+"sports ball",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a021_s0006",
+"tier": "tier3_2typical",
+"anchor": "bear",
+"partners": [
+"teddy bear",
+"chair"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a059_s0001",
+"tier": "tier3_2typical",
+"anchor": "bed",
+"partners": [
+"remote",
+"book"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a059_s0004",
+"tier": "tier3_2typical",
+"anchor": "bed",
+"partners": [
+"laptop",
+"cat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a013_s0007",
+"tier": "tier3_2typical",
+"anchor": "bench",
+"partners": [
+"sports ball",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a013_s0001",
+"tier": "tier3_2typical",
+"anchor": "bench",
+"partners": [
+"umbrella",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a001_s0000",
+"tier": "tier3_2typical",
+"anchor": "bicycle",
+"partners": [
+"stop sign",
+"truck"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a001_s0005",
+"tier": "tier3_2typical",
+"anchor": "bicycle",
+"partners": [
+"person",
+"skateboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a014_s0002",
+"tier": "tier3_2typical",
+"anchor": "bird",
+"partners": [
+"giraffe",
+"potted plant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a014_s0004",
+"tier": "tier3_2typical",
+"anchor": "bird",
+"partners": [
+"boat",
+"cow"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a008_s0000",
+"tier": "tier3_2typical",
+"anchor": "boat",
+"partners": [
+"kite",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a008_s0002",
+"tier": "tier3_2typical",
+"anchor": "boat",
+"partners": [
+"kite",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a073_s0001",
+"tier": "tier3_2typical",
+"anchor": "book",
+"partners": [
+"cat",
+"couch"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a073_s0005",
+"tier": "tier3_2typical",
+"anchor": "book",
+"partners": [
+"remote",
+"keyboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a039_s0002",
+"tier": "tier3_2typical",
+"anchor": "bottle",
+"partners": [
+"knife",
+"chair"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a039_s0004",
+"tier": "tier3_2typical",
+"anchor": "bottle",
+"partners": [
+"spoon",
+"chair"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a045_s0006",
+"tier": "tier3_2typical",
+"anchor": "bowl",
+"partners": [
+"refrigerator",
+"sink"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a045_s0004",
+"tier": "tier3_2typical",
+"anchor": "bowl",
+"partners": [
+"knife",
+"carrot"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a050_s0001",
+"tier": "tier3_2typical",
+"anchor": "broccoli",
+"partners": [
+"sandwich",
+"orange"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a050_s0007",
+"tier": "tier3_2typical",
+"anchor": "broccoli",
+"partners": [
+"knife",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a005_s0006",
+"tier": "tier3_2typical",
+"anchor": "bus",
+"partners": [
+"bicycle",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a005_s0002",
+"tier": "tier3_2typical",
+"anchor": "bus",
+"partners": [
+"motorcycle",
+"bicycle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a055_s0003",
+"tier": "tier3_2typical",
+"anchor": "cake",
+"partners": [
+"spoon",
+"bottle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a055_s0001",
+"tier": "tier3_2typical",
+"anchor": "cake",
+"partners": [
+"wine glass",
+"chair"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a002_s0005",
+"tier": "tier3_2typical",
+"anchor": "car",
+"partners": [
+"parking meter",
+"bicycle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a002_s0002",
+"tier": "tier3_2typical",
+"anchor": "car",
+"partners": [
+"truck",
+"parking meter"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a051_s0001",
+"tier": "tier3_2typical",
+"anchor": "carrot",
+"partners": [
+"broccoli",
+"dining table"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a051_s0003",
+"tier": "tier3_2typical",
+"anchor": "carrot",
+"partners": [
+"hot dog",
+"spoon"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a015_s0000",
+"tier": "tier3_2typical",
+"anchor": "cat",
+"partners": [
+"tv",
+"mouse"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a015_s0007",
+"tier": "tier3_2typical",
+"anchor": "cat",
+"partners": [
+"laptop",
+"tv"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a067_s0003",
+"tier": "tier3_2typical",
+"anchor": "cell phone",
+"partners": [
+"mouse",
+"bottle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a067_s0007",
+"tier": "tier3_2typical",
+"anchor": "cell phone",
+"partners": [
+"backpack",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a056_s0006",
+"tier": "tier3_2typical",
+"anchor": "chair",
+"partners": [
+"mouse",
+"laptop"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a056_s0004",
+"tier": "tier3_2typical",
+"anchor": "chair",
+"partners": [
+"cup",
+"mouse"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a074_s0000",
+"tier": "tier3_2typical",
+"anchor": "clock",
+"partners": [
+"tv",
+"potted plant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a074_s0002",
+"tier": "tier3_2typical",
+"anchor": "clock",
+"partners": [
+"book",
+"vase"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a057_s0006",
+"tier": "tier3_2typical",
+"anchor": "couch",
+"partners": [
+"potted plant",
+"book"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a057_s0002",
+"tier": "tier3_2typical",
+"anchor": "couch",
+"partners": [
+"cat",
+"tv"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a019_s0007",
+"tier": "tier3_2typical",
+"anchor": "cow",
+"partners": [
+"horse",
+"car"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a019_s0005",
+"tier": "tier3_2typical",
+"anchor": "cow",
+"partners": [
+"sheep",
+"bird"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a041_s0001",
+"tier": "tier3_2typical",
+"anchor": "cup",
+"partners": [
+"bottle",
+"knife"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a041_s0000",
+"tier": "tier3_2typical",
+"anchor": "cup",
+"partners": [
+"fork",
+"apple"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a060_s0001",
+"tier": "tier3_2typical",
+"anchor": "dining table",
+"partners": [
+"sandwich",
+"fork"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a060_s0004",
+"tier": "tier3_2typical",
+"anchor": "dining table",
+"partners": [
+"carrot",
+"banana"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a016_s0006",
+"tier": "tier3_2typical",
+"anchor": "dog",
+"partners": [
+"frisbee",
+"stop sign"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a016_s0003",
+"tier": "tier3_2typical",
+"anchor": "dog",
+"partners": [
+"frisbee",
+"boat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a054_s0007",
+"tier": "tier3_2typical",
+"anchor": "donut",
+"partners": [
+"spoon",
+"sandwich"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a054_s0006",
+"tier": "tier3_2typical",
+"anchor": "donut",
+"partners": [
+"dining table",
+"cup"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a020_s0005",
+"tier": "tier3_2typical",
+"anchor": "elephant",
+"partners": [
+"person",
+"potted plant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a020_s0007",
+"tier": "tier3_2typical",
+"anchor": "elephant",
+"partners": [
+"bicycle",
+"boat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a010_s0007",
+"tier": "tier3_2typical",
+"anchor": "fire hydrant",
+"partners": [
+"traffic light",
+"bicycle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a010_s0004",
+"tier": "tier3_2typical",
+"anchor": "fire hydrant",
+"partners": [
+"bicycle",
+"car"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a042_s0003",
+"tier": "tier3_2typical",
+"anchor": "fork",
+"partners": [
+"sandwich",
+"apple"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a029_s0004",
+"tier": "tier3_2typical",
+"anchor": "frisbee",
+"partners": [
+"dog",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a029_s0005",
+"tier": "tier3_2typical",
+"anchor": "frisbee",
+"partners": [
+"dog",
+"bicycle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a023_s0006",
+"tier": "tier3_2typical",
+"anchor": "giraffe",
+"partners": [
+"zebra",
+"cell phone"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a023_s0003",
+"tier": "tier3_2typical",
+"anchor": "giraffe",
+"partners": [
+"bird",
+"handbag"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a078_s0007",
+"tier": "tier3_2typical",
+"anchor": "hair drier",
+"partners": [
+"toilet",
+"bottle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a078_s0001",
+"tier": "tier3_2typical",
+"anchor": "hair drier",
+"partners": [
+"sink",
+"bottle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a026_s0004",
+"tier": "tier3_2typical",
+"anchor": "handbag",
+"partners": [
+"backpack",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a026_s0007",
+"tier": "tier3_2typical",
+"anchor": "handbag",
+"partners": [
+"truck",
+"car"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a017_s0001",
+"tier": "tier3_2typical",
+"anchor": "horse",
+"partners": [
+"cow",
+"handbag"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a017_s0000",
+"tier": "tier3_2typical",
+"anchor": "horse",
+"partners": [
+"cow",
+"tie"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a052_s0002",
+"tier": "tier3_2typical",
+"anchor": "hot dog",
+"partners": [
+"bottle",
+"dining table"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a052_s0001",
+"tier": "tier3_2typical",
+"anchor": "hot dog",
+"partners": [
+"fork",
+"spoon"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a066_s0007",
+"tier": "tier3_2typical",
+"anchor": "keyboard",
+"partners": [
+"cat",
+"tv"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a066_s0006",
+"tier": "tier3_2typical",
+"anchor": "keyboard",
+"partners": [
+"scissors",
+"tv"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a033_s0005",
+"tier": "tier3_2typical",
+"anchor": "kite",
+"partners": [
+"person",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a033_s0006",
+"tier": "tier3_2typical",
+"anchor": "kite",
+"partners": [
+"boat",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a043_s0001",
+"tier": "tier3_2typical",
+"anchor": "knife",
+"partners": [
+"fork",
+"cup"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a043_s0005",
+"tier": "tier3_2typical",
+"anchor": "knife",
+"partners": [
+"fork",
+"apple"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a063_s0002",
+"tier": "tier3_2typical",
+"anchor": "laptop",
+"partners": [
+"bottle",
+"chair"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a063_s0007",
+"tier": "tier3_2typical",
+"anchor": "laptop",
+"partners": [
+"potted plant",
+"chair"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a068_s0004",
+"tier": "tier3_2typical",
+"anchor": "microwave",
+"partners": [
+"cup",
+"chair"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a068_s0006",
+"tier": "tier3_2typical",
+"anchor": "microwave",
+"partners": [
+"bowl",
+"sink"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a003_s0005",
+"tier": "tier3_2typical",
+"anchor": "motorcycle",
+"partners": [
+"car",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a003_s0007",
+"tier": "tier3_2typical",
+"anchor": "motorcycle",
+"partners": [
+"bicycle",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a064_s0002",
+"tier": "tier3_2typical",
+"anchor": "mouse",
+"partners": [
+"book",
+"laptop"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a064_s0003",
+"tier": "tier3_2typical",
+"anchor": "mouse",
+"partners": [
+"tv",
+"laptop"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a049_s0000",
+"tier": "tier3_2typical",
+"anchor": "orange",
+"partners": [
+"carrot",
+"apple"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a049_s0005",
+"tier": "tier3_2typical",
+"anchor": "orange",
+"partners": [
+"toaster",
+"bowl"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a069_s0000",
+"tier": "tier3_2typical",
+"anchor": "oven",
+"partners": [
+"pizza",
+"knife"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a069_s0004",
+"tier": "tier3_2typical",
+"anchor": "oven",
+"partners": [
+"apple",
+"knife"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a012_s0000",
+"tier": "tier3_2typical",
+"anchor": "parking meter",
+"partners": [
+"truck",
+"stop sign"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a012_s0002",
+"tier": "tier3_2typical",
+"anchor": "parking meter",
+"partners": [
+"traffic light",
+"car"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a000_s0001",
+"tier": "tier3_2typical",
+"anchor": "person",
+"partners": [
+"surfboard",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a000_s0000",
+"tier": "tier3_2typical",
+"anchor": "person",
+"partners": [
+"surfboard",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a053_s0000",
+"tier": "tier3_2typical",
+"anchor": "pizza",
+"partners": [
+"oven",
+"bottle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a053_s0004",
+"tier": "tier3_2typical",
+"anchor": "pizza",
+"partners": [
+"knife",
+"oven"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a058_s0005",
+"tier": "tier3_2typical",
+"anchor": "potted plant",
+"partners": [
+"vase",
+"couch"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a058_s0007",
+"tier": "tier3_2typical",
+"anchor": "potted plant",
+"partners": [
+"bottle",
+"couch"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a072_s0002",
+"tier": "tier3_2typical",
+"anchor": "refrigerator",
+"partners": [
+"apple",
+"dining table"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a072_s0004",
+"tier": "tier3_2typical",
+"anchor": "refrigerator",
+"partners": [
+"spoon",
+"apple"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a065_s0006",
+"tier": "tier3_2typical",
+"anchor": "remote",
+"partners": [
+"tv",
+"bed"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a065_s0003",
+"tier": "tier3_2typical",
+"anchor": "remote",
+"partners": [
+"tv",
+"mouse"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a048_s0003",
+"tier": "tier3_2typical",
+"anchor": "sandwich",
+"partners": [
+"orange",
+"carrot"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a048_s0006",
+"tier": "tier3_2typical",
+"anchor": "sandwich",
+"partners": [
+"fork",
+"broccoli"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a076_s0007",
+"tier": "tier3_2typical",
+"anchor": "scissors",
+"partners": [
+"laptop",
+"mouse"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a076_s0005",
+"tier": "tier3_2typical",
+"anchor": "scissors",
+"partners": [
+"laptop",
+"tv"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a018_s0006",
+"tier": "tier3_2typical",
+"anchor": "sheep",
+"partners": [
+"cow",
+"bench"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a018_s0001",
+"tier": "tier3_2typical",
+"anchor": "sheep",
+"partners": [
+"dog",
+"bus"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a071_s0004",
+"tier": "tier3_2typical",
+"anchor": "sink",
+"partners": [
+"vase",
+"cup"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a071_s0007",
+"tier": "tier3_2typical",
+"anchor": "sink",
+"partners": [
+"toilet",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a036_s0001",
+"tier": "tier3_2typical",
+"anchor": "skateboard",
+"partners": [
+"bicycle",
+"bench"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a036_s0005",
+"tier": "tier3_2typical",
+"anchor": "skateboard",
+"partners": [
+"car",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a030_s0004",
+"tier": "tier3_2typical",
+"anchor": "skis",
+"partners": [
+"snowboard",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a030_s0006",
+"tier": "tier3_2typical",
+"anchor": "skis",
+"partners": [
+"backpack",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a031_s0000",
+"tier": "tier3_2typical",
+"anchor": "snowboard",
+"partners": [
+"skis",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a031_s0004",
+"tier": "tier3_2typical",
+"anchor": "snowboard",
+"partners": [
+"person",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a044_s0006",
+"tier": "tier3_2typical",
+"anchor": "spoon",
+"partners": [
+"carrot",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a044_s0000",
+"tier": "tier3_2typical",
+"anchor": "spoon",
+"partners": [
+"dining table",
+"bottle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a032_s0003",
+"tier": "tier3_2typical",
+"anchor": "sports ball",
+"partners": [
+"tennis racket",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a032_s0005",
+"tier": "tier3_2typical",
+"anchor": "sports ball",
+"partners": [
+"bench",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a011_s0003",
+"tier": "tier3_2typical",
+"anchor": "stop sign",
+"partners": [
+"traffic light",
+"bus"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a011_s0007",
+"tier": "tier3_2typical",
+"anchor": "stop sign",
+"partners": [
+"traffic light",
+"bus"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a028_s0007",
+"tier": "tier3_2typical",
+"anchor": "suitcase",
+"partners": [
+"handbag",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a028_s0001",
+"tier": "tier3_2typical",
+"anchor": "suitcase",
+"partners": [
+"backpack",
+"handbag"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a037_s0007",
+"tier": "tier3_2typical",
+"anchor": "surfboard",
+"partners": [
+"boat",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a037_s0006",
+"tier": "tier3_2typical",
+"anchor": "surfboard",
+"partners": [
+"kite",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a077_s0003",
+"tier": "tier3_2typical",
+"anchor": "teddy bear",
+"partners": [
+"couch",
+"bed"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a077_s0006",
+"tier": "tier3_2typical",
+"anchor": "teddy bear",
+"partners": [
+"bed",
+"couch"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a038_s0000",
+"tier": "tier3_2typical",
+"anchor": "tennis racket",
+"partners": [
+"person",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a038_s0001",
+"tier": "tier3_2typical",
+"anchor": "tennis racket",
+"partners": [
+"sports ball",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a027_s0006",
+"tier": "tier3_2typical",
+"anchor": "tie",
+"partners": [
+"wine glass",
+"cake"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a027_s0000",
+"tier": "tier3_2typical",
+"anchor": "tie",
+"partners": [
+"person",
+"handbag"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a070_s0003",
+"tier": "tier3_2typical",
+"anchor": "toaster",
+"partners": [
+"knife",
+"bottle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a070_s0006",
+"tier": "tier3_2typical",
+"anchor": "toaster",
+"partners": [
+"potted plant",
+"wine glass"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a061_s0006",
+"tier": "tier3_2typical",
+"anchor": "toilet",
+"partners": [
+"toothbrush",
+"sink"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a061_s0000",
+"tier": "tier3_2typical",
+"anchor": "toilet",
+"partners": [
+"hair drier",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a079_s0003",
+"tier": "tier3_2typical",
+"anchor": "toothbrush",
+"partners": [
+"hair drier",
+"bottle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a079_s0005",
+"tier": "tier3_2typical",
+"anchor": "toothbrush",
+"partners": [
+"sink",
+"cup"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a009_s0007",
+"tier": "tier3_2typical",
+"anchor": "traffic light",
+"partners": [
+"handbag",
+"truck"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a009_s0006",
+"tier": "tier3_2typical",
+"anchor": "traffic light",
+"partners": [
+"handbag",
+"car"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a006_s0000",
+"tier": "tier3_2typical",
+"anchor": "train",
+"partners": [
+"suitcase",
+"traffic light"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a006_s0004",
+"tier": "tier3_2typical",
+"anchor": "train",
+"partners": [
+"traffic light",
+"suitcase"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a007_s0003",
+"tier": "tier3_2typical",
+"anchor": "truck",
+"partners": [
+"fire hydrant",
+"stop sign"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a007_s0007",
+"tier": "tier3_2typical",
+"anchor": "truck",
+"partners": [
+"bus",
+"motorcycle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a062_s0002",
+"tier": "tier3_2typical",
+"anchor": "tv",
+"partners": [
+"clock",
+"vase"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a062_s0005",
+"tier": "tier3_2typical",
+"anchor": "tv",
+"partners": [
+"vase",
+"clock"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a025_s0001",
+"tier": "tier3_2typical",
+"anchor": "umbrella",
+"partners": [
+"bench",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a025_s0007",
+"tier": "tier3_2typical",
+"anchor": "umbrella",
+"partners": [
+"bench",
+"backpack"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a075_s0003",
+"tier": "tier3_2typical",
+"anchor": "vase",
+"partners": [
+"tv",
+"clock"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a075_s0005",
+"tier": "tier3_2typical",
+"anchor": "vase",
+"partners": [
+"bottle",
+"potted plant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a040_s0003",
+"tier": "tier3_2typical",
+"anchor": "wine glass",
+"partners": [
+"cake",
+"bowl"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a040_s0002",
+"tier": "tier3_2typical",
+"anchor": "wine glass",
+"partners": [
+"cake",
+"chair"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a022_s0000",
+"tier": "tier3_2typical",
+"anchor": "zebra",
+"partners": [
+"giraffe",
+"person"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2typical__a022_s0003",
+"tier": "tier3_2typical",
+"anchor": "zebra",
+"partners": [
+"giraffe",
+"elephant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a004_s0005",
+"tier": "tier3_2atypical",
+"anchor": "airplane",
+"partners": [
+"broccoli",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a004_s0003",
+"tier": "tier3_2atypical",
+"anchor": "airplane",
+"partners": [
+"donut",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a047_s0002",
+"tier": "tier3_2atypical",
+"anchor": "apple",
+"partners": [
+"tennis racket",
+"airplane"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a047_s0007",
+"tier": "tier3_2atypical",
+"anchor": "apple",
+"partners": [
+"zebra",
+"airplane"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a024_s0003",
+"tier": "tier3_2atypical",
+"anchor": "backpack",
+"partners": [
+"bear",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a046_s0000",
+"tier": "tier3_2atypical",
+"anchor": "banana",
+"partners": [
+"hair drier",
+"fire hydrant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a046_s0006",
+"tier": "tier3_2atypical",
+"anchor": "banana",
+"partners": [
+"toilet",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a034_s0001",
+"tier": "tier3_2atypical",
+"anchor": "baseball bat",
+"partners": [
+"sheep",
+"oven"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a034_s0007",
+"tier": "tier3_2atypical",
+"anchor": "baseball bat",
+"partners": [
+"broccoli",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a035_s0002",
+"tier": "tier3_2atypical",
+"anchor": "baseball glove",
+"partners": [
+"spoon",
+"parking meter"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a035_s0005",
+"tier": "tier3_2atypical",
+"anchor": "baseball glove",
+"partners": [
+"knife",
+"skateboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a021_s0003",
+"tier": "tier3_2atypical",
+"anchor": "bear",
+"partners": [
+"parking meter",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a021_s0005",
+"tier": "tier3_2atypical",
+"anchor": "bear",
+"partners": [
+"horse",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a059_s0000",
+"tier": "tier3_2atypical",
+"anchor": "bed",
+"partners": [
+"giraffe",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a059_s0007",
+"tier": "tier3_2atypical",
+"anchor": "bed",
+"partners": [
+"kite",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a013_s0006",
+"tier": "tier3_2atypical",
+"anchor": "bench",
+"partners": [
+"sink",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a013_s0000",
+"tier": "tier3_2atypical",
+"anchor": "bench",
+"partners": [
+"zebra",
+"microwave"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a001_s0006",
+"tier": "tier3_2atypical",
+"anchor": "bicycle",
+"partners": [
+"giraffe",
+"remote"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a001_s0003",
+"tier": "tier3_2atypical",
+"anchor": "bicycle",
+"partners": [
+"zebra",
+"spoon"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a014_s0005",
+"tier": "tier3_2atypical",
+"anchor": "bird",
+"partners": [
+"sandwich",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a014_s0002",
+"tier": "tier3_2atypical",
+"anchor": "bird",
+"partners": [
+"toilet",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a008_s0007",
+"tier": "tier3_2atypical",
+"anchor": "boat",
+"partners": [
+"sink",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a008_s0004",
+"tier": "tier3_2atypical",
+"anchor": "boat",
+"partners": [
+"microwave",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a073_s0004",
+"tier": "tier3_2atypical",
+"anchor": "book",
+"partners": [
+"stop sign",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a073_s0003",
+"tier": "tier3_2atypical",
+"anchor": "book",
+"partners": [
+"skateboard",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a039_s0001",
+"tier": "tier3_2atypical",
+"anchor": "bottle",
+"partners": [
+"traffic light",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a039_s0006",
+"tier": "tier3_2atypical",
+"anchor": "bottle",
+"partners": [
+"elephant",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a045_s0005",
+"tier": "tier3_2atypical",
+"anchor": "bowl",
+"partners": [
+"skateboard",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a045_s0006",
+"tier": "tier3_2atypical",
+"anchor": "bowl",
+"partners": [
+"baseball bat",
+"bus"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a050_s0007",
+"tier": "tier3_2atypical",
+"anchor": "broccoli",
+"partners": [
+"cow",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a050_s0000",
+"tier": "tier3_2atypical",
+"anchor": "broccoli",
+"partners": [
+"snowboard",
+"cow"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a005_s0007",
+"tier": "tier3_2atypical",
+"anchor": "bus",
+"partners": [
+"microwave",
+"sheep"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a005_s0000",
+"tier": "tier3_2atypical",
+"anchor": "bus",
+"partners": [
+"remote",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a055_s0002",
+"tier": "tier3_2atypical",
+"anchor": "cake",
+"partners": [
+"elephant",
+"skis"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a055_s0000",
+"tier": "tier3_2atypical",
+"anchor": "cake",
+"partners": [
+"cow",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a002_s0007",
+"tier": "tier3_2atypical",
+"anchor": "car",
+"partners": [
+"bowl",
+"bear"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a002_s0002",
+"tier": "tier3_2atypical",
+"anchor": "car",
+"partners": [
+"toilet",
+"dining table"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a051_s0002",
+"tier": "tier3_2atypical",
+"anchor": "carrot",
+"partners": [
+"toothbrush",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a051_s0000",
+"tier": "tier3_2atypical",
+"anchor": "carrot",
+"partners": [
+"hair drier",
+"train"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a015_s0003",
+"tier": "tier3_2atypical",
+"anchor": "cat",
+"partners": [
+"baseball bat",
+"skateboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a015_s0002",
+"tier": "tier3_2atypical",
+"anchor": "cat",
+"partners": [
+"frisbee",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a067_s0002",
+"tier": "tier3_2atypical",
+"anchor": "cell phone",
+"partners": [
+"kite",
+"carrot"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a067_s0006",
+"tier": "tier3_2atypical",
+"anchor": "cell phone",
+"partners": [
+"surfboard",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a056_s0001",
+"tier": "tier3_2atypical",
+"anchor": "chair",
+"partners": [
+"sheep",
+"zebra"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a056_s0003",
+"tier": "tier3_2atypical",
+"anchor": "chair",
+"partners": [
+"bear",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a074_s0005",
+"tier": "tier3_2atypical",
+"anchor": "clock",
+"partners": [
+"kite",
+"skateboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a074_s0000",
+"tier": "tier3_2atypical",
+"anchor": "clock",
+"partners": [
+"cow",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a057_s0004",
+"tier": "tier3_2atypical",
+"anchor": "couch",
+"partners": [
+"airplane",
+"cow"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a057_s0007",
+"tier": "tier3_2atypical",
+"anchor": "couch",
+"partners": [
+"cow",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a019_s0006",
+"tier": "tier3_2atypical",
+"anchor": "cow",
+"partners": [
+"pizza",
+"airplane"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a019_s0002",
+"tier": "tier3_2atypical",
+"anchor": "cow",
+"partners": [
+"fork",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a041_s0007",
+"tier": "tier3_2atypical",
+"anchor": "cup",
+"partners": [
+"skateboard",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a041_s0006",
+"tier": "tier3_2atypical",
+"anchor": "cup",
+"partners": [
+"tennis racket",
+"train"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a060_s0000",
+"tier": "tier3_2atypical",
+"anchor": "dining table",
+"partners": [
+"traffic light",
+"bear"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a016_s0000",
+"tier": "tier3_2atypical",
+"anchor": "dog",
+"partners": [
+"zebra",
+"wine glass"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a016_s0007",
+"tier": "tier3_2atypical",
+"anchor": "dog",
+"partners": [
+"zebra",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a054_s0003",
+"tier": "tier3_2atypical",
+"anchor": "donut",
+"partners": [
+"tennis racket",
+"airplane"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a054_s0000",
+"tier": "tier3_2atypical",
+"anchor": "donut",
+"partners": [
+"giraffe",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a020_s0006",
+"tier": "tier3_2atypical",
+"anchor": "elephant",
+"partners": [
+"frisbee",
+"wine glass"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a020_s0003",
+"tier": "tier3_2atypical",
+"anchor": "elephant",
+"partners": [
+"tennis racket",
+"skateboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a010_s0005",
+"tier": "tier3_2atypical",
+"anchor": "fire hydrant",
+"partners": [
+"bear",
+"skis"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a010_s0003",
+"tier": "tier3_2atypical",
+"anchor": "fire hydrant",
+"partners": [
+"scissors",
+"boat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a042_s0007",
+"tier": "tier3_2atypical",
+"anchor": "fork",
+"partners": [
+"skis",
+"cow"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a042_s0002",
+"tier": "tier3_2atypical",
+"anchor": "fork",
+"partners": [
+"sheep",
+"skis"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a029_s0002",
+"tier": "tier3_2atypical",
+"anchor": "frisbee",
+"partners": [
+"giraffe",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a029_s0006",
+"tier": "tier3_2atypical",
+"anchor": "frisbee",
+"partners": [
+"snowboard",
+"elephant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a023_s0006",
+"tier": "tier3_2atypical",
+"anchor": "giraffe",
+"partners": [
+"skateboard",
+"knife"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a023_s0000",
+"tier": "tier3_2atypical",
+"anchor": "giraffe",
+"partners": [
+"frisbee",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a078_s0006",
+"tier": "tier3_2atypical",
+"anchor": "hair drier",
+"partners": [
+"bird",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a078_s0000",
+"tier": "tier3_2atypical",
+"anchor": "hair drier",
+"partners": [
+"stop sign",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a026_s0000",
+"tier": "tier3_2atypical",
+"anchor": "handbag",
+"partners": [
+"skis",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a026_s0002",
+"tier": "tier3_2atypical",
+"anchor": "handbag",
+"partners": [
+"zebra",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a017_s0000",
+"tier": "tier3_2atypical",
+"anchor": "horse",
+"partners": [
+"hot dog",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a017_s0003",
+"tier": "tier3_2atypical",
+"anchor": "horse",
+"partners": [
+"frisbee",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a052_s0006",
+"tier": "tier3_2atypical",
+"anchor": "hot dog",
+"partners": [
+"giraffe",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a052_s0003",
+"tier": "tier3_2atypical",
+"anchor": "hot dog",
+"partners": [
+"elephant",
+"remote"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a066_s0006",
+"tier": "tier3_2atypical",
+"anchor": "keyboard",
+"partners": [
+"surfboard",
+"elephant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a066_s0000",
+"tier": "tier3_2atypical",
+"anchor": "keyboard",
+"partners": [
+"truck",
+"zebra"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a033_s0000",
+"tier": "tier3_2atypical",
+"anchor": "kite",
+"partners": [
+"orange",
+"bear"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a033_s0007",
+"tier": "tier3_2atypical",
+"anchor": "kite",
+"partners": [
+"bear",
+"donut"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a043_s0006",
+"tier": "tier3_2atypical",
+"anchor": "knife",
+"partners": [
+"tennis racket",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a043_s0003",
+"tier": "tier3_2atypical",
+"anchor": "knife",
+"partners": [
+"bus",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a063_s0007",
+"tier": "tier3_2atypical",
+"anchor": "laptop",
+"partners": [
+"surfboard",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a068_s0004",
+"tier": "tier3_2atypical",
+"anchor": "microwave",
+"partners": [
+"zebra",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a068_s0006",
+"tier": "tier3_2atypical",
+"anchor": "microwave",
+"partners": [
+"train",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a003_s0005",
+"tier": "tier3_2atypical",
+"anchor": "motorcycle",
+"partners": [
+"oven",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a003_s0007",
+"tier": "tier3_2atypical",
+"anchor": "motorcycle",
+"partners": [
+"giraffe",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a064_s0003",
+"tier": "tier3_2atypical",
+"anchor": "mouse",
+"partners": [
+"snowboard",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a064_s0002",
+"tier": "tier3_2atypical",
+"anchor": "mouse",
+"partners": [
+"hair drier",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a049_s0004",
+"tier": "tier3_2atypical",
+"anchor": "orange",
+"partners": [
+"snowboard",
+"train"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a049_s0003",
+"tier": "tier3_2atypical",
+"anchor": "orange",
+"partners": [
+"sheep",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a069_s0006",
+"tier": "tier3_2atypical",
+"anchor": "oven",
+"partners": [
+"snowboard",
+"sports ball"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a069_s0007",
+"tier": "tier3_2atypical",
+"anchor": "oven",
+"partners": [
+"fire hydrant",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a012_s0001",
+"tier": "tier3_2atypical",
+"anchor": "parking meter",
+"partners": [
+"spoon",
+"bear"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a012_s0005",
+"tier": "tier3_2atypical",
+"anchor": "parking meter",
+"partners": [
+"bowl",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a000_s0005",
+"tier": "tier3_2atypical",
+"anchor": "person",
+"partners": [
+"mouse",
+"broccoli"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a000_s0007",
+"tier": "tier3_2atypical",
+"anchor": "person",
+"partners": [
+"giraffe",
+"carrot"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a053_s0003",
+"tier": "tier3_2atypical",
+"anchor": "pizza",
+"partners": [
+"airplane",
+"horse"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a053_s0002",
+"tier": "tier3_2atypical",
+"anchor": "pizza",
+"partners": [
+"elephant",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a058_s0002",
+"tier": "tier3_2atypical",
+"anchor": "potted plant",
+"partners": [
+"giraffe",
+"train"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a058_s0003",
+"tier": "tier3_2atypical",
+"anchor": "potted plant",
+"partners": [
+"kite",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a072_s0004",
+"tier": "tier3_2atypical",
+"anchor": "refrigerator",
+"partners": [
+"train",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a072_s0002",
+"tier": "tier3_2atypical",
+"anchor": "refrigerator",
+"partners": [
+"skis",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a065_s0007",
+"tier": "tier3_2atypical",
+"anchor": "remote",
+"partners": [
+"sheep",
+"fire hydrant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a065_s0003",
+"tier": "tier3_2atypical",
+"anchor": "remote",
+"partners": [
+"cow",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a048_s0000",
+"tier": "tier3_2atypical",
+"anchor": "sandwich",
+"partners": [
+"bear",
+"train"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a048_s0002",
+"tier": "tier3_2atypical",
+"anchor": "sandwich",
+"partners": [
+"zebra",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a076_s0000",
+"tier": "tier3_2atypical",
+"anchor": "scissors",
+"partners": [
+"fire hydrant",
+"boat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a076_s0002",
+"tier": "tier3_2atypical",
+"anchor": "scissors",
+"partners": [
+"train",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a018_s0006",
+"tier": "tier3_2atypical",
+"anchor": "sheep",
+"partners": [
+"frisbee",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a018_s0007",
+"tier": "tier3_2atypical",
+"anchor": "sheep",
+"partners": [
+"oven",
+"fire hydrant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a071_s0007",
+"tier": "tier3_2atypical",
+"anchor": "sink",
+"partners": [
+"kite",
+"train"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a071_s0004",
+"tier": "tier3_2atypical",
+"anchor": "sink",
+"partners": [
+"stop sign",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a036_s0007",
+"tier": "tier3_2atypical",
+"anchor": "skateboard",
+"partners": [
+"elephant",
+"sheep"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a036_s0000",
+"tier": "tier3_2atypical",
+"anchor": "skateboard",
+"partners": [
+"apple",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a030_s0002",
+"tier": "tier3_2atypical",
+"anchor": "skis",
+"partners": [
+"apple",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a030_s0006",
+"tier": "tier3_2atypical",
+"anchor": "skis",
+"partners": [
+"carrot",
+"cow"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a031_s0000",
+"tier": "tier3_2atypical",
+"anchor": "snowboard",
+"partners": [
+"bird",
+"carrot"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a031_s0001",
+"tier": "tier3_2atypical",
+"anchor": "snowboard",
+"partners": [
+"elephant",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a044_s0000",
+"tier": "tier3_2atypical",
+"anchor": "spoon",
+"partners": [
+"baseball glove",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a044_s0004",
+"tier": "tier3_2atypical",
+"anchor": "spoon",
+"partners": [
+"skis",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a032_s0004",
+"tier": "tier3_2atypical",
+"anchor": "sports ball",
+"partners": [
+"sheep",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a032_s0000",
+"tier": "tier3_2atypical",
+"anchor": "sports ball",
+"partners": [
+"sink",
+"traffic light"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a011_s0007",
+"tier": "tier3_2atypical",
+"anchor": "stop sign",
+"partners": [
+"sink",
+"mouse"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a011_s0006",
+"tier": "tier3_2atypical",
+"anchor": "stop sign",
+"partners": [
+"broccoli",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a028_s0002",
+"tier": "tier3_2atypical",
+"anchor": "suitcase",
+"partners": [
+"sandwich",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a028_s0005",
+"tier": "tier3_2atypical",
+"anchor": "suitcase",
+"partners": [
+"baseball glove",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a037_s0006",
+"tier": "tier3_2atypical",
+"anchor": "surfboard",
+"partners": [
+"hot dog",
+"cat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a037_s0003",
+"tier": "tier3_2atypical",
+"anchor": "surfboard",
+"partners": [
+"hot dog",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a077_s0000",
+"tier": "tier3_2atypical",
+"anchor": "teddy bear",
+"partners": [
+"giraffe",
+"train"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a077_s0002",
+"tier": "tier3_2atypical",
+"anchor": "teddy bear",
+"partners": [
+"airplane",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a038_s0006",
+"tier": "tier3_2atypical",
+"anchor": "tennis racket",
+"partners": [
+"parking meter",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a038_s0003",
+"tier": "tier3_2atypical",
+"anchor": "tennis racket",
+"partners": [
+"knife",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a027_s0007",
+"tier": "tier3_2atypical",
+"anchor": "tie",
+"partners": [
+"bear",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a027_s0004",
+"tier": "tier3_2atypical",
+"anchor": "tie",
+"partners": [
+"sink",
+"fire hydrant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a070_s0004",
+"tier": "tier3_2atypical",
+"anchor": "toaster",
+"partners": [
+"elephant",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a070_s0005",
+"tier": "tier3_2atypical",
+"anchor": "toaster",
+"partners": [
+"giraffe",
+"traffic light"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a061_s0001",
+"tier": "tier3_2atypical",
+"anchor": "toilet",
+"partners": [
+"sheep",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a061_s0003",
+"tier": "tier3_2atypical",
+"anchor": "toilet",
+"partners": [
+"tennis racket",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a079_s0003",
+"tier": "tier3_2atypical",
+"anchor": "toothbrush",
+"partners": [
+"sheep",
+"broccoli"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a079_s0000",
+"tier": "tier3_2atypical",
+"anchor": "toothbrush",
+"partners": [
+"parking meter",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a009_s0002",
+"tier": "tier3_2atypical",
+"anchor": "traffic light",
+"partners": [
+"hair drier",
+"knife"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a009_s0004",
+"tier": "tier3_2atypical",
+"anchor": "traffic light",
+"partners": [
+"cat",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a006_s0007",
+"tier": "tier3_2atypical",
+"anchor": "train",
+"partners": [
+"bear",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a006_s0000",
+"tier": "tier3_2atypical",
+"anchor": "train",
+"partners": [
+"bear",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a007_s0004",
+"tier": "tier3_2atypical",
+"anchor": "truck",
+"partners": [
+"toilet",
+"wine glass"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a007_s0007",
+"tier": "tier3_2atypical",
+"anchor": "truck",
+"partners": [
+"oven",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a062_s0006",
+"tier": "tier3_2atypical",
+"anchor": "tv",
+"partners": [
+"kite",
+"traffic light"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a062_s0004",
+"tier": "tier3_2atypical",
+"anchor": "tv",
+"partners": [
+"snowboard",
+"sheep"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a025_s0005",
+"tier": "tier3_2atypical",
+"anchor": "umbrella",
+"partners": [
+"mouse",
+"airplane"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a025_s0007",
+"tier": "tier3_2atypical",
+"anchor": "umbrella",
+"partners": [
+"airplane",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a075_s0004",
+"tier": "tier3_2atypical",
+"anchor": "vase",
+"partners": [
+"baseball bat",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a075_s0006",
+"tier": "tier3_2atypical",
+"anchor": "vase",
+"partners": [
+"zebra",
+"skis"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a040_s0007",
+"tier": "tier3_2atypical",
+"anchor": "wine glass",
+"partners": [
+"airplane",
+"zebra"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a040_s0000",
+"tier": "tier3_2atypical",
+"anchor": "wine glass",
+"partners": [
+"hair drier",
+"truck"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a022_s0007",
+"tier": "tier3_2atypical",
+"anchor": "zebra",
+"partners": [
+"baseball glove",
+"sink"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier3_2atypical__a022_s0006",
+"tier": "tier3_2atypical",
+"anchor": "zebra",
+"partners": [
+"fire hydrant",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a004_s0008",
+"tier": "tier_never",
+"anchor": "airplane",
+"partners": [
+"fork",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a004_s0006",
+"tier": "tier_never",
+"anchor": "airplane",
+"partners": [
+"banana",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a047_s0006",
+"tier": "tier_never",
+"anchor": "apple",
+"partners": [
+"airplane",
+"zebra"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a047_s0003",
+"tier": "tier_never",
+"anchor": "apple",
+"partners": [
+"giraffe",
+"frisbee"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a024_s0001",
+"tier": "tier_never",
+"anchor": "backpack",
+"partners": [
+"broccoli",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a024_s0003",
+"tier": "tier_never",
+"anchor": "backpack",
+"partners": [
+"cake",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a046_s0005",
+"tier": "tier_never",
+"anchor": "banana",
+"partners": [
+"giraffe",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a046_s0004",
+"tier": "tier_never",
+"anchor": "banana",
+"partners": [
+"zebra",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a034_s0006",
+"tier": "tier_never",
+"anchor": "baseball bat",
+"partners": [
+"parking meter",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a034_s0005",
+"tier": "tier_never",
+"anchor": "baseball bat",
+"partners": [
+"parking meter",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a035_s0000",
+"tier": "tier_never",
+"anchor": "baseball glove",
+"partners": [
+"surfboard",
+"scissors"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a035_s0003",
+"tier": "tier_never",
+"anchor": "baseball glove",
+"partners": [
+"broccoli",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a021_s0002",
+"tier": "tier_never",
+"anchor": "bear",
+"partners": [
+"kite",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a021_s0008",
+"tier": "tier_never",
+"anchor": "bear",
+"partners": [
+"kite",
+"laptop"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a059_s0002",
+"tier": "tier_never",
+"anchor": "bed",
+"partners": [
+"zebra",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a059_s0003",
+"tier": "tier_never",
+"anchor": "bed",
+"partners": [
+"parking meter",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a014_s0006",
+"tier": "tier_never",
+"anchor": "bird",
+"partners": [
+"snowboard",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a014_s0005",
+"tier": "tier_never",
+"anchor": "bird",
+"partners": [
+"snowboard",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a008_s0001",
+"tier": "tier_never",
+"anchor": "boat",
+"partners": [
+"toaster",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a008_s0004",
+"tier": "tier_never",
+"anchor": "boat",
+"partners": [
+"zebra",
+"toaster"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a039_s0002",
+"tier": "tier_never",
+"anchor": "bottle",
+"partners": [
+"parking meter",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a039_s0000",
+"tier": "tier_never",
+"anchor": "bottle",
+"partners": [
+"kite",
+"motorcycle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a050_s0005",
+"tier": "tier_never",
+"anchor": "broccoli",
+"partners": [
+"snowboard",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a050_s0004",
+"tier": "tier_never",
+"anchor": "broccoli",
+"partners": [
+"parking meter",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a005_s0006",
+"tier": "tier_never",
+"anchor": "bus",
+"partners": [
+"fork",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a005_s0008",
+"tier": "tier_never",
+"anchor": "bus",
+"partners": [
+"broccoli",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a055_s0008",
+"tier": "tier_never",
+"anchor": "cake",
+"partners": [
+"giraffe",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a002_s0003",
+"tier": "tier_never",
+"anchor": "car",
+"partners": [
+"broccoli",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a002_s0001",
+"tier": "tier_never",
+"anchor": "car",
+"partners": [
+"oven",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a051_s0006",
+"tier": "tier_never",
+"anchor": "carrot",
+"partners": [
+"snowboard",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a051_s0003",
+"tier": "tier_never",
+"anchor": "carrot",
+"partners": [
+"zebra",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a015_s0007",
+"tier": "tier_never",
+"anchor": "cat",
+"partners": [
+"snowboard",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a015_s0005",
+"tier": "tier_never",
+"anchor": "cat",
+"partners": [
+"snowboard",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a067_s0000",
+"tier": "tier_never",
+"anchor": "cell phone",
+"partners": [
+"giraffe",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a067_s0002",
+"tier": "tier_never",
+"anchor": "cell phone",
+"partners": [
+"surfboard",
+"cow"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a056_s0006",
+"tier": "tier_never",
+"anchor": "chair",
+"partners": [
+"traffic light",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a056_s0008",
+"tier": "tier_never",
+"anchor": "chair",
+"partners": [
+"sheep",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a057_s0001",
+"tier": "tier_never",
+"anchor": "couch",
+"partners": [
+"traffic light",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a057_s0006",
+"tier": "tier_never",
+"anchor": "couch",
+"partners": [
+"traffic light",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a019_s0000",
+"tier": "tier_never",
+"anchor": "cow",
+"partners": [
+"baseball bat",
+"broccoli"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a019_s0005",
+"tier": "tier_never",
+"anchor": "cow",
+"partners": [
+"parking meter",
+"sandwich"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a041_s0006",
+"tier": "tier_never",
+"anchor": "cup",
+"partners": [
+"giraffe",
+"motorcycle"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a041_s0002",
+"tier": "tier_never",
+"anchor": "cup",
+"partners": [
+"cow",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a060_s0000",
+"tier": "tier_never",
+"anchor": "dining table",
+"partners": [
+"zebra",
+"fire hydrant"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a060_s0005",
+"tier": "tier_never",
+"anchor": "dining table",
+"partners": [
+"tennis racket",
+"train"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a016_s0001",
+"tier": "tier_never",
+"anchor": "dog",
+"partners": [
+"airplane",
+"broccoli"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a016_s0007",
+"tier": "tier_never",
+"anchor": "dog",
+"partners": [
+"elephant",
+"stop sign"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a054_s0000",
+"tier": "tier_never",
+"anchor": "donut",
+"partners": [
+"bear",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a054_s0003",
+"tier": "tier_never",
+"anchor": "donut",
+"partners": [
+"elephant",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a020_s0002",
+"tier": "tier_never",
+"anchor": "elephant",
+"partners": [
+"tennis racket",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a020_s0001",
+"tier": "tier_never",
+"anchor": "elephant",
+"partners": [
+"frisbee",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a010_s0006",
+"tier": "tier_never",
+"anchor": "fire hydrant",
+"partners": [
+"giraffe",
+"toaster"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a010_s0008",
+"tier": "tier_never",
+"anchor": "fire hydrant",
+"partners": [
+"zebra",
+"laptop"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a042_s0003",
+"tier": "tier_never",
+"anchor": "fork",
+"partners": [
+"tennis racket",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a042_s0006",
+"tier": "tier_never",
+"anchor": "fork",
+"partners": [
+"giraffe",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a029_s0007",
+"tier": "tier_never",
+"anchor": "frisbee",
+"partners": [
+"zebra",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a029_s0003",
+"tier": "tier_never",
+"anchor": "frisbee",
+"partners": [
+"hot dog",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a023_s0000",
+"tier": "tier_never",
+"anchor": "giraffe",
+"partners": [
+"parking meter",
+"apple"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a023_s0006",
+"tier": "tier_never",
+"anchor": "giraffe",
+"partners": [
+"parking meter",
+"broccoli"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a078_s0002",
+"tier": "tier_never",
+"anchor": "hair drier",
+"partners": [
+"fire hydrant",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a078_s0005",
+"tier": "tier_never",
+"anchor": "hair drier",
+"partners": [
+"traffic light",
+"knife"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a026_s0001",
+"tier": "tier_never",
+"anchor": "handbag",
+"partners": [
+"bear",
+"skis"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a026_s0000",
+"tier": "tier_never",
+"anchor": "handbag",
+"partners": [
+"giraffe",
+"broccoli"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a017_s0008",
+"tier": "tier_never",
+"anchor": "horse",
+"partners": [
+"bear",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a017_s0005",
+"tier": "tier_never",
+"anchor": "horse",
+"partners": [
+"bear",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a052_s0004",
+"tier": "tier_never",
+"anchor": "hot dog",
+"partners": [
+"airplane",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a052_s0005",
+"tier": "tier_never",
+"anchor": "hot dog",
+"partners": [
+"bear",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a066_s0003",
+"tier": "tier_never",
+"anchor": "keyboard",
+"partners": [
+"zebra",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a066_s0002",
+"tier": "tier_never",
+"anchor": "keyboard",
+"partners": [
+"giraffe",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a033_s0007",
+"tier": "tier_never",
+"anchor": "kite",
+"partners": [
+"elephant",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a033_s0001",
+"tier": "tier_never",
+"anchor": "kite",
+"partners": [
+"giraffe",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a043_s0006",
+"tier": "tier_never",
+"anchor": "knife",
+"partners": [
+"skateboard",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a043_s0002",
+"tier": "tier_never",
+"anchor": "knife",
+"partners": [
+"zebra",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a063_s0004",
+"tier": "tier_never",
+"anchor": "laptop",
+"partners": [
+"fire hydrant",
+"bear"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a068_s0003",
+"tier": "tier_never",
+"anchor": "microwave",
+"partners": [
+"cow",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a068_s0007",
+"tier": "tier_never",
+"anchor": "microwave",
+"partners": [
+"train",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a003_s0001",
+"tier": "tier_never",
+"anchor": "motorcycle",
+"partners": [
+"zebra",
+"oven"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a003_s0002",
+"tier": "tier_never",
+"anchor": "motorcycle",
+"partners": [
+"baseball glove",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a064_s0003",
+"tier": "tier_never",
+"anchor": "mouse",
+"partners": [
+"airplane",
+"zebra"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a064_s0002",
+"tier": "tier_never",
+"anchor": "mouse",
+"partners": [
+"kite",
+"toaster"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a049_s0003",
+"tier": "tier_never",
+"anchor": "orange",
+"partners": [
+"zebra",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a049_s0007",
+"tier": "tier_never",
+"anchor": "orange",
+"partners": [
+"parking meter",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a069_s0004",
+"tier": "tier_never",
+"anchor": "oven",
+"partners": [
+"parking meter",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a069_s0006",
+"tier": "tier_never",
+"anchor": "oven",
+"partners": [
+"parking meter",
+"surfboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a012_s0005",
+"tier": "tier_never",
+"anchor": "parking meter",
+"partners": [
+"baseball glove",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a012_s0002",
+"tier": "tier_never",
+"anchor": "parking meter",
+"partners": [
+"giraffe",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a000_s0002",
+"tier": "tier_never",
+"anchor": "person",
+"partners": [
+"sheep",
+"bed"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a000_s0005",
+"tier": "tier_never",
+"anchor": "person",
+"partners": [
+"bear",
+"microwave"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a053_s0008",
+"tier": "tier_never",
+"anchor": "pizza",
+"partners": [
+"zebra",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a053_s0004",
+"tier": "tier_never",
+"anchor": "pizza",
+"partners": [
+"skis",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a058_s0006",
+"tier": "tier_never",
+"anchor": "potted plant",
+"partners": [
+"cow",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a058_s0004",
+"tier": "tier_never",
+"anchor": "potted plant",
+"partners": [
+"cow",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a072_s0006",
+"tier": "tier_never",
+"anchor": "refrigerator",
+"partners": [
+"parking meter",
+"zebra"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a072_s0007",
+"tier": "tier_never",
+"anchor": "refrigerator",
+"partners": [
+"zebra",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a065_s0002",
+"tier": "tier_never",
+"anchor": "remote",
+"partners": [
+"giraffe",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a048_s0003",
+"tier": "tier_never",
+"anchor": "sandwich",
+"partners": [
+"giraffe",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a048_s0005",
+"tier": "tier_never",
+"anchor": "sandwich",
+"partners": [
+"zebra",
+"skis"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a076_s0006",
+"tier": "tier_never",
+"anchor": "scissors",
+"partners": [
+"cow",
+"skis"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a076_s0002",
+"tier": "tier_never",
+"anchor": "scissors",
+"partners": [
+"boat",
+"zebra"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a018_s0007",
+"tier": "tier_never",
+"anchor": "sheep",
+"partners": [
+"tennis racket",
+"toaster"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a018_s0004",
+"tier": "tier_never",
+"anchor": "sheep",
+"partners": [
+"frisbee",
+"orange"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a071_s0007",
+"tier": "tier_never",
+"anchor": "sink",
+"partners": [
+"bear",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a071_s0000",
+"tier": "tier_never",
+"anchor": "sink",
+"partners": [
+"bear",
+"kite"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a036_s0005",
+"tier": "tier_never",
+"anchor": "skateboard",
+"partners": [
+"giraffe",
+"scissors"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a036_s0006",
+"tier": "tier_never",
+"anchor": "skateboard",
+"partners": [
+"giraffe",
+"banana"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a030_s0001",
+"tier": "tier_never",
+"anchor": "skis",
+"partners": [
+"sheep",
+"toaster"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a030_s0004",
+"tier": "tier_never",
+"anchor": "skis",
+"partners": [
+"sheep",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a031_s0007",
+"tier": "tier_never",
+"anchor": "snowboard",
+"partners": [
+"frisbee",
+"broccoli"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a031_s0006",
+"tier": "tier_never",
+"anchor": "snowboard",
+"partners": [
+"tennis racket",
+"spoon"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a044_s0006",
+"tier": "tier_never",
+"anchor": "spoon",
+"partners": [
+"bear",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a044_s0005",
+"tier": "tier_never",
+"anchor": "spoon",
+"partners": [
+"kite",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a032_s0004",
+"tier": "tier_never",
+"anchor": "sports ball",
+"partners": [
+"toilet",
+"toaster"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a032_s0003",
+"tier": "tier_never",
+"anchor": "sports ball",
+"partners": [
+"broccoli",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a011_s0006",
+"tier": "tier_never",
+"anchor": "stop sign",
+"partners": [
+"hot dog",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a011_s0000",
+"tier": "tier_never",
+"anchor": "stop sign",
+"partners": [
+"bear",
+"toaster"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a037_s0002",
+"tier": "tier_never",
+"anchor": "surfboard",
+"partners": [
+"knife",
+"hair drier"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a037_s0005",
+"tier": "tier_never",
+"anchor": "surfboard",
+"partners": [
+"bear",
+"oven"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a077_s0006",
+"tier": "tier_never",
+"anchor": "teddy bear",
+"partners": [
+"parking meter",
+"zebra"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a077_s0000",
+"tier": "tier_never",
+"anchor": "teddy bear",
+"partners": [
+"parking meter",
+"baseball glove"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a038_s0001",
+"tier": "tier_never",
+"anchor": "tennis racket",
+"partners": [
+"giraffe",
+"apple"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a038_s0007",
+"tier": "tier_never",
+"anchor": "tennis racket",
+"partners": [
+"giraffe",
+"apple"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a070_s0006",
+"tier": "tier_never",
+"anchor": "toaster",
+"partners": [
+"skateboard",
+"toilet"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a070_s0002",
+"tier": "tier_never",
+"anchor": "toaster",
+"partners": [
+"kite",
+"tennis racket"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a061_s0005",
+"tier": "tier_never",
+"anchor": "toilet",
+"partners": [
+"giraffe",
+"hot dog"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a061_s0004",
+"tier": "tier_never",
+"anchor": "toilet",
+"partners": [
+"airplane",
+"fork"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a079_s0008",
+"tier": "tier_never",
+"anchor": "toothbrush",
+"partners": [
+"giraffe",
+"cake"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a079_s0002",
+"tier": "tier_never",
+"anchor": "toothbrush",
+"partners": [
+"train",
+"giraffe"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a009_s0004",
+"tier": "tier_never",
+"anchor": "traffic light",
+"partners": [
+"giraffe",
+"fork"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a009_s0002",
+"tier": "tier_never",
+"anchor": "traffic light",
+"partners": [
+"zebra",
+"toaster"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a006_s0000",
+"tier": "tier_never",
+"anchor": "train",
+"partners": [
+"bear",
+"pizza"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a006_s0007",
+"tier": "tier_never",
+"anchor": "train",
+"partners": [
+"toaster",
+"toothbrush"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a075_s0002",
+"tier": "tier_never",
+"anchor": "vase",
+"partners": [
+"giraffe",
+"baseball bat"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a075_s0000",
+"tier": "tier_never",
+"anchor": "vase",
+"partners": [
+"frisbee",
+"skis"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a040_s0007",
+"tier": "tier_never",
+"anchor": "wine glass",
+"partners": [
+"giraffe",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a040_s0000",
+"tier": "tier_never",
+"anchor": "wine glass",
+"partners": [
+"zebra",
+"snowboard"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a022_s0002",
+"tier": "tier_never",
+"anchor": "zebra",
+"partners": [
+"parking meter",
+"carrot"
+],
+"strict": ""
+},
+{
+"scene_id": "v2_tier_never__a022_s0000",
+"tier": "tier_never",
+"anchor": "zebra",
+"partners": [
+"baseball glove",
+"mouse"
+],
+"strict": ""
+}
+]
